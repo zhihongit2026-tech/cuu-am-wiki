@@ -1,0 +1,76 @@
+Uri: https://cuu-am-wiki.pages.dev/
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\index.htm
+Content Type: text/html
+
+Uri: https://cuu-am-wiki.pages.dev/assets/index-B0G42SdI.css
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\assets\index-B0G42SdI.css
+Content Type: text/css
+
+Uri: https://cuu-am-wiki.pages.dev/assets/index-B4x8RG2y.js
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\assets\index-B4x8RG2y.js
+Content Type: application/javascript
+
+Uri: https://cuu-am-wiki.pages.dev/assets/wuxia-bg-J8kayxa6.png
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\assets\wuxia-bg-J8kayxa6.png
+Content Type: image/png
+
+Uri: https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif+SC:wght@400;600;700&display=swap
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HScJ18y.ttf
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\s\bevietnampro\v12\QdVMSTAyLFyeg_IDWvOJmVES_HScJ18y.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HSMIF8y.ttf
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\s\bevietnampro\v12\QdVMSTAyLFyeg_IDWvOJmVES_HSMIF8y.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HTEJl8y.ttf
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\s\bevietnampro\v12\QdVMSTAyLFyeg_IDWvOJmVES_HTEJl8y.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HToIV8y.ttf
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\s\bevietnampro\v12\QdVMSTAyLFyeg_IDWvOJmVES_HToIV8y.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/bevietnampro/v12/QdVNSTAyLFyeg_IDWvOJmVES_HwyBX8.ttf
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\s\bevietnampro\v12\QdVNSTAyLFyeg_IDWvOJmVES_HwyBX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/bevietnampro/v12/QdVPSTAyLFyeg_IDWvOJmVES_Eww.ttf
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\s\bevietnampro\v12\QdVPSTAyLFyeg_IDWvOJmVES_Eww.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/notoserif/v33/ga6iaw1J5X9T9RW6j9bNVls-hfgvz8JcMofYTa32J4wsL2JAlAhZdlejwA.ttf
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\s\notoserif\v33\ga6iaw1J5X9T9RW6j9bNVls-hfgvz8JcMofYTa32J4wsL2JAlAhZdlejwA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/notoserif/v33/ga6iaw1J5X9T9RW6j9bNVls-hfgvz8JcMofYTa32J4wsL2JAlAhZqFCjwA.ttf
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\s\notoserif\v33\ga6iaw1J5X9T9RW6j9bNVls-hfgvz8JcMofYTa32J4wsL2JAlAhZqFCjwA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/notoserif/v33/ga6iaw1J5X9T9RW6j9bNVls-hfgvz8JcMofYTa32J4wsL2JAlAhZT1ejwA.ttf
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\s\notoserif\v33\ga6iaw1J5X9T9RW6j9bNVls-hfgvz8JcMofYTa32J4wsL2JAlAhZT1ejwA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/notoserif/v33/ga6saw1J5X9T9RW6j9bNfFIMZhhWnFTyNZIQD1-_FXP0RgnaOg9MYBNLg8cP.ttf
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\s\notoserif\v33\ga6saw1J5X9T9RW6j9bNfFIMZhhWnFTyNZIQD1-_FXP0RgnaOg9MYBNLg8cP.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7RcrCWv.ttf
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\s\notoserifsc\v36\H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7RcrCWv.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7RlrCWv.ttf
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\s\notoserifsc\v36\H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7RlrCWv.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWv.ttf
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\s\notoserifsc\v36\H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWv.ttf
+Content Type: font/ttf
+
+Uri: https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000
+File Name: C:\Downloaded Web Sites\cuu-am-wiki.pages.dev\pagead\js\f.txt
+Content Type: text/javascript
+
