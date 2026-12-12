@@ -1,0 +1,8 @@
+const skilllist = [{ "name": "Ma đạp thất tinh", "id": "CS_jh_tmjt01.json", "Photo": "icon/skill/cs_jh_tmjt01.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Ma tùy không sinh", "id": "CS_jh_tmjt02.json", "Photo": "icon/skill/cs_jh_tmjt02.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "1300", "LockTargetTime": "1300", "LockSrcDist": "-0.08", "LockTargetDist": "0" } } }, { "name": "Ma cực đồ tình", "id": "CS_jh_tmjt03.json", "Photo": "icon/skill/cs_jh_tmjt03.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "2300", "LockTargetTime": "2300", "LockSrcDist": "1.27", "LockTargetDist": "4", "SrcDodgeTime": "566", "TargetDodgeTime": "566", "SrcDodgeDist": "2.73", "TargetDodgeDist": "3.5" } } }, { "name": "Ma tình mê tung", "id": "CS_jh_tmjt04.json", "Photo": "icon/skill/cs_jh_tmjt04.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "hư chiêu", "lock": 0 } }, { "name": "Ma tà phân phi", "id": "CS_jh_tmjt05.json", "Photo": "icon/skill/cs_jh_tmjt05.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "giá chiêu", "lock": 0 } }, { "name": "Ma khí túng hoành", "id": "CS_jh_tmjt06.json", "Photo": "icon/skill/cs_jh_tmjt06.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Ma đạo hoành hành", "id": "CS_jh_tmjt07.json", "Photo": "icon/skill/cs_jh_tmjt07.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0, "isSP": true } }];
+const CS_jh_tmjt = {
+  skilllist
+};
+export {
+  CS_jh_tmjt as default,
+  skilllist
+};

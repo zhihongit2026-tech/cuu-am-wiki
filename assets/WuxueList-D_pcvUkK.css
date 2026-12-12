@@ -1,0 +1,90 @@
+
+.list-container[data-v-6edb6374] { height: 100vh; display: flex; flex-direction: column; background: #f1f1f1; font-family: sans-serif;
+}
+
+/* Header chuẩn mobile app */
+.header[data-v-6edb6374] { background: #333; color: white; padding: 15px; display: flex; justify-content: space-between; align-items: center; z-index: 10;
+}
+.header-left[data-v-6edb6374] { display: flex; align-items: center;
+}
+.back-link[data-v-6edb6374] { color: #ff8f00; text-decoration: none; font-size: 20px; margin-right: 15px;
+}
+.header h2[data-v-6edb6374] { margin: 0; font-size: 1.1em;
+}
+.stats[data-v-6edb6374] { font-size: 0.8em; color: #aaa;
+}
+.layout[data-v-6edb6374] { display: flex; flex: 1; overflow: hidden;
+}
+
+/* Sidebar bên trái */
+.sidebar[data-v-6edb6374] { width: 110px; background: #e0e0e0; overflow-y: auto; border-right: 1px solid #ccc;
+}
+.side-item[data-v-6edb6374] { 
+  padding: 15px 10px; 
+  font-size: 13px; 
+  color: #555; 
+  cursor: pointer; 
+  border-bottom: 1px solid #d0d0d0;
+  text-align: center;
+  line-height: 1.4;
+}
+.side-item.active[data-v-6edb6374] { 
+  background: #fff; 
+  color: #e65100; 
+  font-weight: bold; 
+  border-left: 4px solid #e65100;
+}
+
+/* Nội dung chính bên phải */
+.main-content[data-v-6edb6374] { flex: 1; display: flex; flex-direction: column; background: #f1f1f1;
+}
+.search-section[data-v-6edb6374] { padding: 10px; background: #fff; border-bottom: 1px solid #ddd;
+}
+.search-bar[data-v-6edb6374] { 
+  width: 100%; 
+  padding: 8px 12px; 
+  border-radius: 20px; 
+  border: 1px solid #ddd; 
+  outline: none; 
+  box-sizing: border-box;
+}
+.grid[data-v-6edb6374] { padding: 10px; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; overflow-y: auto;
+}
+
+/* Card bộ võ */
+.wuxue-card[data-v-6edb6374] { text-decoration: none; color: inherit;
+}
+.card-inner[data-v-6edb6374] { 
+  background: white; 
+  padding: 10px; 
+  border-radius: 8px; 
+  display: flex; 
+  align-items: center; 
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  transition: 0.2s;
+}
+.wuxue-card:hover .card-inner[data-v-6edb6374] { transform: translateY(-2px); box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+.wuxue-icon[data-v-6edb6374] { width: 44px; height: 44px; border-radius: 6px; margin-right: 10px; border: 1px solid #eee;
+}
+.wuxue-name[data-v-6edb6374] { font-weight: bold; font-size: 13px; color: #333; margin-bottom: 4px;
+}
+.wuxue-meta[data-v-6edb6374] { display: flex; gap: 5px; flex-wrap: wrap;
+}
+.wuxing-tag[data-v-6edb6374] { font-size: 10px; padding: 1px 5px; border-radius: 3px; font-weight: bold;
+}
+/* Màu sắc theo hệ */
+.wuxing-tag.柔[data-v-6edb6374] { background: #e3f2fd; color: #1976d2;
+}
+.wuxing-tag.刚[data-v-6edb6374] { background: #ffebee; color: #d32f2f;
+}
+.wuxing-tag.阴[data-v-6edb6374] { background: #f3e5f5; color: #7b1fa2;
+}
+.wuxing-tag.阳[data-v-6edb6374] { background: #fff3e0; color: #e65100;
+}
+.wuxing-tag.太极[data-v-6edb6374] { background: #f5f5f5; color: #616161;
+}
+.group-tag[data-v-6edb6374] { font-size: 10px; color: #888; background: #eee; padding: 1px 5px; border-radius: 3px;
+}
+.no-data[data-v-6edb6374] { text-align: center; padding: 40px; color: #999; font-style: italic;
+}

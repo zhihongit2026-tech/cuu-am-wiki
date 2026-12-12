@@ -1,0 +1,8 @@
+const skilllist = [{ "name": "Xà bàn thanh trúc", "id": "CS_gbqj_lsbf01.json", "Photo": "icon/skill/wx_jh_lszf01.png", "skill_var": { "wuxing": "Cương", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Long xà phi động", "id": "CS_gbqj_lsbf02.json", "Photo": "icon/skill/wx_jh_lszf02.png", "skill_var": { "wuxing": "Cương", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "1033", "LockTargetTime": "1033", "LockSrcDist": "0.01", "LockTargetDist": "0.3", "SrcDodgeTime": "1000", "TargetDodgeTime": "1000", "SrcDodgeDist": "0.01", "TargetDodgeDist": "1" } } }, { "name": "Xà nhập thử huyệt", "id": "CS_gbqj_lsbf03.json", "Photo": "icon/skill/wx_jh_lszf06.png", "skill_var": { "wuxing": "Cương", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Xà khẩu phong châm", "id": "CS_gbqj_lsbf04.json", "Photo": "icon/skill/wx_jh_lszf03.png", "skill_var": { "wuxing": "Cương", "skilltype": "Hư chiêu", "lock": 0 } }, { "name": "Thường sơn xà thế", "id": "CS_gbqj_lsbf05.json", "Photo": "icon/skill/wx_jh_lszf05.png", "skill_var": { "wuxing": "Cương", "skilltype": "Giá chiêu", "lock": 0 } }, { "name": "Phong thỉ trường xà", "id": "CS_gbqj_lsbf06.json", "Photo": "icon/skill/wx_jh_lszf07.png", "skill_var": { "wuxing": "Cương", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "3567", "LockTargetTime": "3567", "LockSrcDist": "6.95", "LockTargetDist": "8.79", "SrcDodgeTime": "2233", "TargetDodgeTime": "2233", "SrcDodgeDist": "3.02", "TargetDodgeDist": "4.2" }, "isSP": true } }, { "name": "Xà hành thử thoan", "id": "CS_gbqj_lsbf07.json", "Photo": "icon/skill/wx_jh_lszf04.png", "skill_var": { "wuxing": "Cương", "skilltype": "Khí chiêu", "lock": 0 } }];
+const CS_gbqj_lsbf = {
+  skilllist
+};
+export {
+  CS_gbqj_lsbf as default,
+  skilllist
+};

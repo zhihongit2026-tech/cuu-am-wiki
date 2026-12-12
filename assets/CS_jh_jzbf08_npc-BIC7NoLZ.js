@@ -1,0 +1,32 @@
+const skillname = "Vĩnh tự bát pháp";
+const name = "Vương Viên (Khí Trường)";
+const nQuality = "";
+const wuxing = "";
+const skilltype = "thực chiêu";
+const lock = 0;
+const Photo = "icon/skill/cs_jh_jzbf08.png";
+const power = "";
+const data = [{ "now": 0, "sum": 0, "desc": "Trấn NPC đại phong xa", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }], "CoolDownTime": null, "HeightDiff": "8", "HitCount": "10", "DamageCalculate": { "argv": ["1134", "S.Thương ngoại công", "492", "4.5", "5", ""], "n": "0.125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Trấn NPC đại phong xa", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }], "CoolDownTime": null, "HeightDiff": "8", "HitCount": "10", "DamageCalculate": { "argv": ["1134", "S.Thương ngoại công", "619", "4.5", "5", ""], "n": "0.125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Trấn NPC đại phong xa", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }], "CoolDownTime": null, "HeightDiff": "8", "HitCount": "10", "DamageCalculate": { "argv": ["1134", "S.Thương ngoại công", "757", "4.5", "5", ""], "n": "0.125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Trấn NPC đại phong xa", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }], "CoolDownTime": null, "HeightDiff": "8", "HitCount": "10", "DamageCalculate": { "argv": ["1134", "S.Thương ngoại công", "847", "4.5", "5", ""], "n": "0.125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Trấn NPC đại phong xa", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }], "CoolDownTime": null, "HeightDiff": "8", "HitCount": "10", "DamageCalculate": { "argv": ["1134", "S.Thương ngoại công", "1007", "4.5", "5", ""], "n": "0.125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Trấn NPC đại phong xa", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }], "CoolDownTime": null, "HeightDiff": "8", "HitCount": "10", "DamageCalculate": { "argv": ["1134", "S.Thương ngoại công", "1170", "4.5", "5", ""], "n": "0.125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Trấn NPC đại phong xa", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }], "CoolDownTime": null, "HeightDiff": "8", "HitCount": "10", "DamageCalculate": { "argv": ["1134", "S.Thương ngoại công", "1352", "4.5", "5", ""], "n": "0.125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Trấn NPC đại phong xa", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }], "CoolDownTime": null, "HeightDiff": "8", "HitCount": "10", "DamageCalculate": { "argv": ["1134", "S.Thương ngoại công", "1541", "4.5", "5", ""], "n": "0.125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Trấn NPC đại phong xa", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }], "CoolDownTime": null, "HeightDiff": "8", "HitCount": "10", "DamageCalculate": { "argv": ["1134", "S.Thương ngoại công", "1733", "4.5", "5", ""], "n": "0.125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Trấn NPC đại phong xa", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }], "CoolDownTime": null, "HeightDiff": "8", "HitCount": "10", "DamageCalculate": { "argv": ["1134", "S.Thương ngoại công", "1944", "4.5", "5", ""], "n": "0.125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Trấn NPC đại phong xa", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }], "CoolDownTime": null, "HeightDiff": "8", "HitCount": "10", "DamageCalculate": { "argv": ["1134", "S.Thương ngoại công", "2161", "4.5", "5", ""], "n": "0.125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Trấn NPC đại phong xa", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 8 mét phạm vi" }], "CoolDownTime": null, "HeightDiff": "8", "HitCount": "10", "DamageCalculate": { "argv": ["1134", "S.Thương ngoại công", "2388", "4.5", "5", ""], "n": "0.125", "arr": ["MeleePower", "MagicPower"] } }];
+const CS_jh_jzbf08_npc = {
+  skillname,
+  name,
+  nQuality,
+  wuxing,
+  skilltype,
+  lock,
+  Photo,
+  power,
+  data
+};
+export {
+  Photo,
+  data,
+  CS_jh_jzbf08_npc as default,
+  lock,
+  nQuality,
+  name,
+  power,
+  skillname,
+  skilltype,
+  wuxing
+};

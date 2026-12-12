@@ -1,0 +1,29 @@
+const name = "Vu Khư Hội Ý Công";
+const Photo = "icon/neigong/ng_wxp_101.png";
+const summary = 'Nội công nghiên tu, càng lên cao, càng truy cầu"ôn tập","ý hội".Thường xuyên ôn tập kiến thức cũ, mà mỗi lần đều có thu hoạch mới, thì sở học ở tại ta, mà ứng dụng của nó vô cùng.';
+const anger = "";
+const school = "Thuộc về: Giang Hồ";
+const level = [{ "now": "560", "sum": 0, "data": { "BufferID": "buf_ng_wxp_003", "BufferLevel": "4", "DexAdd": "32", "IngAdd": "64", "Level": "1", "NeiGongLevel": "67", "SpiAdd": "32", "StaAdd": "80", "StrAdd": "112", "MaxHPAdd": "3990", "MaxMPAdd": "995", "MaxParryAdd": "4110", "MinMagicDefAdd": "95" }, "level": "Sở Hướng Phi Mị" }, { "now": "840", "sum": 560, "data": { "BufferID": "buf_ng_wxp_003", "BufferLevel": "4", "DexAdd": "38", "IngAdd": "77", "Level": "2", "NeiGongLevel": "77", "SpiAdd": "38", "StaAdd": "96", "StrAdd": "134", "MaxHPAdd": "4800", "MaxMPAdd": "1195", "MaxParryAdd": "4560", "MinMagicDefAdd": "115" }, "level": "Thần Công Cái Thế" }, { "now": "1120", "sum": 1400, "data": { "BufferID": "buf_ng_wxp_004", "BufferLevel": "5", "DexAdd": "77", "IngAdd": "101", "Level": "3", "NeiGongLevel": "105", "SpiAdd": "71", "StaAdd": "137", "StrAdd": "208", "MaxHPAdd": "7410", "MaxMPAdd": "1850", "MaxParryAdd": "5940", "MinMagicDefAdd": "165" }, "level": "Siêu Phàm Nhập Thánh" }, { "now": "1400", "sum": 2520, "data": { "BufferID": "buf_ng_wxp_005", "BufferLevel": "5", "DexAdd": "110", "IngAdd": "131", "Level": "4", "NeiGongLevel": "121", "SpiAdd": "102", "StaAdd": "153", "StrAdd": "234", "MaxHPAdd": "9090", "MaxMPAdd": "2270", "MaxParryAdd": "6840", "MinMagicDefAdd": "195" }, "level": "Thâm Tàng Bất Lộ" }, { "now": 0, "sum": 3920, "data": { "BufferID": "buf_ng_wxp_006", "BufferLevel": "5", "DexAdd": "120", "IngAdd": "184", "Level": "5", "NeiGongLevel": "141", "SpiAdd": "101", "StaAdd": "184", "StrAdd": "331", "MaxHPAdd": "11430", "MaxMPAdd": "2860", "MaxParryAdd": "8130", "MinMagicDefAdd": "235" }, "level": "Thâm Bất Khả Trắc" }];
+const shuxing = "Thái Cực";
+const buffer = { "buf_ng_wxp_003_4": 'Đỡ đòn thành công có xác suất nhận được “Huyền Dịch Hộ Mạch”<br><span style="color:#FF3030">Huyền Dịch Hộ Mạch</span>: Phòng ngự nội ngoại công tăng 50% và mỗi lần đỡ đòn có thể hồi phục 110 điểm sức bền đỡ đòn, duy trì 12 giây。<br><span style="color:#FF3030">Bế Khí</span>: Có thể vĩnh viễn hô hấp dưới nước.', "buf_ng_wxp_004_5": 'Bị tấn công có xác suất thêm “Thi Y” cho bản thân;<br><span style="color:#FF3030">Thi Y</span>: Sát thương phải chịu giảm 30% và sẽ nhuốm “Thi Dược” lên kẻ địch tấn công bản thân (tối đa ảnh hưởng 5 mục tiêu), duy trì 12 giây, và kẻ địch đầu tiên bị nhuốm phải chịu ảnh hưởng sẽ khiến lần tấn công tiếp theo của chúng bị phong chiêu 3 giây。<br><span style="color:#FF3030">Thi Dược</span>: Mỗi lần bị tấn công sẽ chịu thêm 30% sát thương, duy trì 12 giây。<br><span style="color:#CFB53B">Thi Tâm Điên</span>: Trong thời gian hồi khí khi tấn công kẻ địch chưa đỡ đòn có xác suất kích hoạt “Thi Dược” ngắn ngủi, khiến chúng mỗi lần bị tấn công chịu thêm 100% sát thương, duy trì 3 giây (chỉ 1 lần).', "buf_ng_wxp_005_5": '<span style="color:#FF3030">Quy Giáp Văn</span>: Tấn công kẻ địch tự động hiện ra "Quy Giáp Văn", mỗi 2 giây tích lũy 1 tầng, giới hạn 9 tầng, mỗi tầng tăng 5% sát thương bạo kích và 0.8% bỏ qua phòng ngự nội ngoại công của bản thân, sau khi cộng dồn đến 9 tầng sẽ biến mất nhanh chóng。<br><span style="color:#FF3030">Bặc Văn</span>: Khi bị tấn công có xác suất thêm “Bặc Văn” cho bản thân, mỗi tầng tăng 8% giảm miễn sát thương bạo kích, tối đa cộng dồn 3 tầng, khi cộng dồn đến 3 tầng, đòn đánh tiếp theo chịu sát thương giảm 100%, Bặc Văn duy trì 12 giây。<br><span style="color:#9932CD">Linh Giác - Thẩm Thời Độ Thế:</span>: Trong thời gian nhận “Quy Giáp Văn” và chưa đạt đến giới hạn nếu bạo kích kẻ địch có xác suất mở ra Linh Giác, khiến “Quy Giáp Văn” sau khi cộng dồn đến 9 tầng sẽ biến mất chậm chạp, kéo dài thêm 5 giây thời gian duy trì (dùng chung hồi khí với Dũ Chiến Việt Minh).<br><span style="color:#9932CD">Linh Giác - Dũ Chiến Việt Minh:</span>: Trong thời gian nhận “Bặc Văn” nếu đỡ đòn kẻ địch có xác suất mở ra Linh Giác, sau khi “Bặc Văn” kết thúc, trong 8 giây tiếp theo sát thương phải chịu giảm 50% (dùng chung hồi khí với Thẩm Thời Độ Thế)', "buf_ng_wxp_006_5": '<span style="color:#FF3030">Linh Trạch Đả Kích</span>: Tấn công kẻ địch có xác suất thêm “Vũ Thực” cho mục tiêu, giảm 30% phòng ngự nội ngoại công, 50% tốc độ di chuyển của chúng, và mỗi giây tổn thất một lượng khí huyết nhất định, duy trì 10 giây. (Nếu bản thân tồn tại “Lôi Cực Phản Chế”, thì khi tấn công có xác suất gây sát thương bằng 5% khí huyết tối đa của bản thân cho chúng, chỉ 1 lần)<br><span style="color:#FF3030">Lôi Hài Cốt Minh</span>: Khi bị tấn công có xác suất thêm “Lôi Cực Phản Chế” cho bản thân, phản lại 70% sát thương của lần tấn công này, kích hoạt tối đa 3 lần, lần thứ 3 sẽ gây ra một vụ nổ khí chấn tai cưỡng chế đẩy lui người chơi xung quanh bản thân 3 mét, duy trì 10 giây (tối đa ảnh hưởng 5 mục tiêu). (Nếu kẻ địch tồn tại “Vũ Thực”, thì khi phản lại sát thương có xác suất cực lớn gây sát thương bằng 5% khí huyết tối đa của bản thân cho chúng, chỉ 1 lần)<br><span style="color:#CFB53B">Lôi Vũ Phong Bạo</span>: Tấn công và bị tấn công đều có xác suất cầu mưa thành công, dẫn dắt thiên lôi<br>Hiệu quả giảm phòng ngự nội ngoại công của “Vũ Thực” tăng lên 39%, lượng khí huyết tổn thất mỗi giây tăng 30%, và khi tấn công mặc định bản thân tồn tại “Lôi Cực Phản Chế”;<br>Sát thương phản lại của “Lôi Cực Phản Chế” tăng lên 100%, và khi kích hoạt mặc định kẻ địch tồn tại “Vũ Thực”, duy trì 20 giây. (Kích hoạt “Lôi Vũ Phong Bạo” sẽ đặt lại hồi khí của “Vũ Thực” và “Lôi Cực Phản Chế”)' };
+const ng_wxp_101 = {
+  name,
+  Photo,
+  summary,
+  anger,
+  school,
+  level,
+  shuxing,
+  buffer
+};
+export {
+  Photo,
+  anger,
+  buffer,
+  ng_wxp_101 as default,
+  level,
+  name,
+  school,
+  shuxing,
+  summary
+};

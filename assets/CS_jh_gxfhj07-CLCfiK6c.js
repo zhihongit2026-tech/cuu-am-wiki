@@ -1,0 +1,32 @@
+const skillname = "Phù hoa quyết";
+const name = "Bão u độc";
+const nQuality = "Tuyệt đỉnh công phu";
+const wuxing = "Thái Cực";
+const skilltype = "giá chiêu";
+const lock = 0;
+const Photo = "icon/skill/cs_jh_gxfhj07.png";
+const power = "★★★★☆";
+const data = [{ "now": "133200", "sum": 0, "desc": 'U lan trong khe núi, không người vẫn tự tỏa hương. Khi đỡ đòn thành công: Có 50% tỷ lệ thêm trạng thái <span style="color:#FFAE00">“Bão U”</span> cho kẻ tấn công (Thời gian duy trì trạng thái tăng theo cấp chiêu thức).', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "13" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }], "CoolDownTime": 1, "DamageCalculate": "" }, { "now": "217700", "sum": 133200, "desc": 'U lan trong khe núi, không người vẫn tự tỏa hương. Khi đỡ đòn thành công: Có 50% tỷ lệ thêm trạng thái <span style="color:#FFAE00">“Bão U”</span> cho kẻ tấn công (Thời gian duy trì trạng thái tăng theo cấp chiêu thức).', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "17" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }], "CoolDownTime": 1, "DamageCalculate": "" }, { "now": "263750", "sum": 350900, "desc": 'U lan trong khe núi, không người vẫn tự tỏa hương. Khi đỡ đòn thành công: Có 50% tỷ lệ thêm trạng thái <span style="color:#FFAE00">“Bão U”</span> cho kẻ tấn công (Thời gian duy trì trạng thái tăng theo cấp chiêu thức).', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "20" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }], "CoolDownTime": 1, "DamageCalculate": "" }, { "now": "390350", "sum": 614650, "desc": 'U lan trong khe núi, không người vẫn tự tỏa hương. Khi đỡ đòn thành công: Có 50% tỷ lệ thêm trạng thái <span style="color:#FFAE00">“Bão U”</span> cho kẻ tấn công (Thời gian duy trì trạng thái tăng theo cấp chiêu thức).', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "23" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }], "CoolDownTime": 1, "DamageCalculate": "" }, { "now": "566000", "sum": 1005e3, "desc": 'U lan trong khe núi, không người vẫn tự tỏa hương. Khi đỡ đòn thành công: Có 50% tỷ lệ thêm trạng thái <span style="color:#FFAE00">“Bão U”</span> cho kẻ tấn công (Thời gian duy trì trạng thái tăng theo cấp chiêu thức).', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "28" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }], "CoolDownTime": 1, "DamageCalculate": "" }, { "now": "625700", "sum": 1571e3, "desc": 'U lan trong khe núi, không người vẫn tự tỏa hương. Khi đỡ đòn thành công: Có 50% tỷ lệ thêm trạng thái <span style="color:#FFAE00">“Bão U”</span> cho kẻ tấn công (Thời gian duy trì trạng thái tăng theo cấp chiêu thức).', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "33" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }], "CoolDownTime": 1, "DamageCalculate": "" }, { "now": "729550", "sum": 2196700, "desc": 'U lan trong khe núi, không người vẫn tự tỏa hương. Khi đỡ đòn thành công: Có 50% tỷ lệ thêm trạng thái <span style="color:#FFAE00">“Bão U”</span> cho kẻ tấn công (Thời gian duy trì trạng thái tăng theo cấp chiêu thức).', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "39" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }], "CoolDownTime": 1, "DamageCalculate": "" }, { "now": "833400", "sum": 2926250, "desc": 'U lan trong khe núi, không người vẫn tự tỏa hương. Khi đỡ đòn thành công: Có 50% tỷ lệ thêm trạng thái <span style="color:#FFAE00">“Bão U”</span> cho kẻ tấn công (Thời gian duy trì trạng thái tăng theo cấp chiêu thức).', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "45" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }], "CoolDownTime": 1, "DamageCalculate": "" }, { "now": "937200", "sum": 3759650, "desc": 'U lan trong khe núi, không người vẫn tự tỏa hương. Khi đỡ đòn thành công: Có 50% tỷ lệ thêm trạng thái <span style="color:#FFAE00">“Bão U”</span> cho kẻ tấn công (Thời gian duy trì trạng thái tăng theo cấp chiêu thức).', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "50" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }], "CoolDownTime": 1, "DamageCalculate": "" }, { "now": 0, "sum": 4696850, "desc": 'U lan trong khe núi, không người vẫn tự tỏa hương. Khi đỡ đòn thành công: Có 50% tỷ lệ thêm trạng thái <span style="color:#FFAE00">“Bão U”</span> cho kẻ tấn công (Thời gian duy trì trạng thái tăng theo cấp chiêu thức).', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "57" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }], "CoolDownTime": 1, "DamageCalculate": "" }];
+const CS_jh_gxfhj07 = {
+  skillname,
+  name,
+  nQuality,
+  wuxing,
+  skilltype,
+  lock,
+  Photo,
+  power,
+  data
+};
+export {
+  Photo,
+  data,
+  CS_jh_gxfhj07 as default,
+  lock,
+  nQuality,
+  name,
+  power,
+  skillname,
+  skilltype,
+  wuxing
+};

@@ -1,0 +1,64 @@
+
+/* Giao diện chuẩn mô phỏng App */
+.app-container[data-v-d799a5c0] { height: 100vh; display: flex; flex-direction: column; background-color: #f1f1f1; font-family: sans-serif; color: #333;
+}
+.loading-screen[data-v-d799a5c0] { display: flex; justify-content: center; align-items: center; height: 100vh; color: #666; font-size: 1.2em;
+}
+.nav-bar[data-v-d799a5c0] { background-color: #1976d2; color: #fff; display: flex; align-items: center; padding: 15px; flex-shrink: 0;
+}
+.back-btn[data-v-d799a5c0] { cursor: pointer; display: flex; align-items: center; font-size: 1em; width: 80px; transition: 0.2s;
+}
+.back-btn[data-v-d799a5c0]:hover { color: #bbdefb;
+}
+.back-arrow[data-v-d799a5c0] { margin-right: 5px; font-size: 1.2em;
+}
+.nav-title[data-v-d799a5c0] { flex-grow: 1; text-align: center; font-size: 1.1em; font-weight: bold; margin-right: 80px;
+}
+.scroll-content[data-v-d799a5c0] { flex-grow: 1; overflow-y: auto; padding: 10px;
+}
+.base-card[data-v-d799a5c0] { background: #fff; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); overflow: hidden;
+}
+.card-title[data-v-d799a5c0] { font-size: 1em; font-weight: bold; padding: 12px 15px; border-bottom: 1px solid #eee; color: #1976d2; background: #fafafa;
+}
+.info-card[data-v-d799a5c0] { padding: 15px;
+}
+.main-profile[data-v-d799a5c0] { display: flex; align-items: center; margin-bottom: 15px;
+}
+.ng-icon[data-v-d799a5c0] { width: 64px; height: 64px; border-radius: 8px; object-fit: cover; border: 1px solid #ddd; margin-right: 15px;
+}
+.ng-icon-placeholder[data-v-d799a5c0] { width: 64px; height: 64px; border-radius: 8px; background: #eee; line-height: 64px; text-align: center; color: #aaa; margin-right: 15px;
+}
+.ng-name[data-v-d799a5c0] { margin: 0; font-size: 1.3em; color: #222;
+}
+.ng-summary[data-v-d799a5c0] { font-size: 0.95em; color: #555; line-height: 1.6; padding-top: 10px; border-top: 1px dashed #eee;
+}
+.level-row[data-v-d799a5c0] { display: flex; justify-content: space-between; align-items: center; padding: 12px 15px;
+}
+.row-label[data-v-d799a5c0] { font-weight: bold; color: #444;
+}
+.level-select[data-v-d799a5c0] { padding: 6px 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 0.95em; outline: none; background: #f9f9f9; width: 160px;
+}
+.level-select[data-v-d799a5c0]:focus { border-color: #1976d2;
+}
+.stat-row[data-v-d799a5c0] { display: flex; justify-content: space-between; padding: 12px 15px; border-bottom: 1px solid #f5f5f5; font-size: 0.95em;
+}
+.stat-row[data-v-d799a5c0]:last-child { border-bottom: none;
+}
+.stat-label[data-v-d799a5c0] { color: #666;
+}
+.stat-value[data-v-d799a5c0] { font-weight: bold; color: #333;
+}
+.stat-value.highlight[data-v-d799a5c0] { color: #d32f2f;
+}
+.stats-grid[data-v-d799a5c0] { display: flex; flex-wrap: wrap; padding: 5px 0;
+}
+.grid-item[data-v-d799a5c0] { width: 50%; padding: 10px 15px; box-sizing: border-box; display: flex; justify-content: space-between; border-bottom: 1px solid #f5f5f5; font-size: 0.9em;
+}
+.grid-item[data-v-d799a5c0]:nth-child(odd) { border-right: 1px solid #f5f5f5;
+}
+.g-label[data-v-d799a5c0] { color: #666;
+}
+.g-val[data-v-d799a5c0] { font-weight: bold; color: #1976d2;
+}
+.no-data[data-v-d799a5c0] { padding: 15px; color: #888; font-style: italic; text-align: center; width: 100%;
+}

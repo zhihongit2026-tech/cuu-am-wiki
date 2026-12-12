@@ -1,0 +1,35 @@
+const skillname = "Thiên Sơn Kiếm Pháp";
+const name = "Lãnh mai phất sơn";
+const nQuality = "Tuyệt kỹ giang hồ";
+const wuxing = "Thái Cực";
+const skilltype = "giá chiêu";
+const lock = 0;
+const skill_hit = { "sum": "0.033 giây", "cunt": 1, "string": "0.033 giây( Chỉ Cung CấP Tham Khảo )" };
+const Photo = "icon/skill/cs_ts_tsjf07.png";
+const power = "★★☆";
+const data = [{ "now": "178950", "sum": 0, "desc": 'Một mình trên núi cao dựa vào nỗi buồn, ngàn tầng băng phách soi chiếu trời dài, đỡ đòn nhận một tầng <span style="color:#FFAE00">Băng Hàn Chi Khí</span>, có thể cộng dồn 10 tầng, sau khi đủ 10 tầng có thể chủ động thi triển, dùng <span style="color:#FFAE00">Băng Hàn Chi Khí</span> phong ấn băng bản thân, miễn nhiễm hầu hết sát thương (nguồn sát thương từ người chơi) và khống chế, nhưng bản thân cũng không thể xuất chiêu hay di chuyển, duy trì 2 giây. Sau khi thi triển xóa bỏ <span style="color:#FFAE00">Băng Hàn Chi Khí</span> đang cộng dồn và vào thời gian hồi chiêu 20 giây<br>Sử dụng bộ võ công khác xóa bỏ trạng thái này', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "15" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }, { "name": "Dùng Hạn Chế", "value": "Cần dùng Đơn Kiếm" }], "CoolDownTime": 1, "HitCount": "1", "DamageCalculate": "" }, { "now": "275300", "sum": 178950, "desc": 'Một mình trên núi cao dựa vào nỗi buồn, ngàn tầng băng phách soi chiếu trời dài, đỡ đòn nhận một tầng <span style="color:#FFAE00">Băng Hàn Chi Khí</span>, có thể cộng dồn 10 tầng, sau khi đủ 10 tầng có thể chủ động thi triển, dùng <span style="color:#FFAE00">Băng Hàn Chi Khí</span> phong ấn băng bản thân, miễn nhiễm hầu hết sát thương (nguồn sát thương từ người chơi) và khống chế, nhưng bản thân cũng không thể xuất chiêu hay di chuyển, duy trì 2 giây. Sau khi thi triển xóa bỏ <span style="color:#FFAE00">Băng Hàn Chi Khí</span> đang cộng dồn và vào thời gian hồi chiêu 18 giây<br>Sử dụng bộ võ công khác xóa bỏ trạng thái này', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "19" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }, { "name": "Dùng Hạn Chế", "value": "Cần dùng Đơn Kiếm" }], "CoolDownTime": 1, "HitCount": "1", "DamageCalculate": "" }, { "now": "550550", "sum": 454250, "desc": 'Một mình trên núi cao dựa vào nỗi buồn, ngàn tầng băng phách soi chiếu trời dài, đỡ đòn nhận một tầng <span style="color:#FFAE00">Băng Hàn Chi Khí</span>, có thể cộng dồn 10 tầng, sau khi đủ 10 tầng có thể chủ động thi triển, dùng <span style="color:#FFAE00">Băng Hàn Chi Khí</span> phong ấn băng bản thân, miễn nhiễm hầu hết sát thương (nguồn sát thương từ người chơi) và khống chế, nhưng bản thân cũng không thể xuất chiêu hay di chuyển, duy trì 2 giây. Sau khi thi triển xóa bỏ <span style="color:#FFAE00">Băng Hàn Chi Khí</span> đang cộng dồn và vào thời gian hồi chiêu 16 giây<br>Sử dụng bộ võ công khác xóa bỏ trạng thái này', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "23" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }, { "name": "Dùng Hạn Chế", "value": "Cần dùng Đơn Kiếm" }], "CoolDownTime": 1, "HitCount": "1", "DamageCalculate": "" }, { "now": "883100", "sum": 1004800, "desc": 'Một mình trên núi cao dựa vào nỗi buồn, ngàn tầng băng phách soi chiếu trời dài, đỡ đòn nhận một tầng <span style="color:#FFAE00">Băng Hàn Chi Khí</span>, có thể cộng dồn 10 tầng, sau khi đủ 10 tầng có thể chủ động thi triển, dùng <span style="color:#FFAE00">Băng Hàn Chi Khí</span> phong ấn băng bản thân, miễn nhiễm hầu hết sát thương (nguồn sát thương từ người chơi) và khống chế, nhưng bản thân cũng không thể xuất chiêu hay di chuyển, duy trì 2 giây. Sau khi thi triển xóa bỏ <span style="color:#FFAE00">Băng Hàn Chi Khí</span> đang cộng dồn và vào thời gian hồi chiêu 14 giây<br>Sử dụng bộ võ công khác xóa bỏ trạng thái này', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "28" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }, { "name": "Dùng Hạn Chế", "value": "Cần dùng Đơn Kiếm" }], "CoolDownTime": 1, "HitCount": "1", "DamageCalculate": "" }, { "now": "1286650", "sum": 1887900, "desc": 'Một mình trên núi cao dựa vào nỗi buồn, ngàn tầng băng phách soi chiếu trời dài, đỡ đòn nhận một tầng <span style="color:#FFAE00">Băng Hàn Chi Khí</span>, có thể cộng dồn 10 tầng, sau khi đủ 10 tầng có thể chủ động thi triển, dùng <span style="color:#FFAE00">Băng Hàn Chi Khí</span> phong ấn băng bản thân, miễn nhiễm hầu hết sát thương (nguồn sát thương từ người chơi) và khống chế, nhưng bản thân cũng không thể xuất chiêu hay di chuyển, duy trì 2 giây. Sau khi thi triển xóa bỏ <span style="color:#FFAE00">Băng Hàn Chi Khí</span> đang cộng dồn và vào thời gian hồi chiêu 12 giây<br>Sử dụng bộ võ công khác xóa bỏ trạng thái này', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "33" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }, { "name": "Dùng Hạn Chế", "value": "Cần dùng Đơn Kiếm" }], "CoolDownTime": 1, "HitCount": "1", "DamageCalculate": "" }, { "now": "1481900", "sum": 3174550, "desc": 'Một mình trên núi cao dựa vào nỗi buồn, ngàn tầng băng phách soi chiếu trời dài, đỡ đòn nhận một tầng <span style="color:#FFAE00">Băng Hàn Chi Khí</span>, có thể cộng dồn 10 tầng, sau khi đủ 10 tầng có thể chủ động thi triển, dùng <span style="color:#FFAE00">Băng Hàn Chi Khí</span> phong ấn băng bản thân, miễn nhiễm hầu hết sát thương (nguồn sát thương từ người chơi) và khống chế, nhưng bản thân cũng không thể xuất chiêu hay di chuyển, duy trì 3 giây. Sau khi thi triển xóa bỏ <span style="color:#FFAE00">Băng Hàn Chi Khí</span> đang cộng dồn và vào thời gian hồi chiêu 10 giây<br>Sử dụng bộ võ công khác xóa bỏ trạng thái này', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "39" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }, { "name": "Dùng Hạn Chế", "value": "Cần dùng Đơn Kiếm" }], "CoolDownTime": 1, "HitCount": "1", "DamageCalculate": "" }];
+const CS_ts_tsjf07 = {
+  skillname,
+  name,
+  nQuality,
+  wuxing,
+  skilltype,
+  lock,
+  skill_hit,
+  Photo,
+  power,
+  data
+};
+export {
+  Photo,
+  data,
+  CS_ts_tsjf07 as default,
+  lock,
+  nQuality,
+  name,
+  power,
+  skill_hit,
+  skillname,
+  skilltype,
+  wuxing
+};

@@ -1,0 +1,32 @@
+const skillname = "Thiên Ma Thích Quyết";
+const name = "Thủy nguyệt huyễn cảnh";
+const nQuality = "";
+const wuxing = "";
+const skilltype = "thực chiêu";
+const lock = 0;
+const Photo = "";
+const power = "";
+const data = [{ "now": 0, "sum": 0, "desc": "Đánh ngã mục tiêu xung quanh", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Không Phải Viễn Trình, trạng thái Lấy Mình Vì mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 5 mét phạm vi" }], "CoolDownTime": 1, "HeightDiff": "5", "HitCount": "10", "DamageCalculate": { "argv": ["492", "S.Thương Âm", "81", "1", "1", ""], "n": "0.08125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Đánh ngã mục tiêu xung quanh", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Không Phải Viễn Trình, trạng thái Lấy Mình Vì mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 5 mét phạm vi" }], "CoolDownTime": 1, "HeightDiff": "5", "HitCount": "10", "DamageCalculate": { "argv": ["492", "S.Thương Âm", "109", "1", "1", ""], "n": "0.08125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Đánh ngã mục tiêu xung quanh", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Không Phải Viễn Trình, trạng thái Lấy Mình Vì mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 5 mét phạm vi" }], "CoolDownTime": 1, "HeightDiff": "5", "HitCount": "10", "DamageCalculate": { "argv": ["492", "S.Thương Âm", "138", "1", "1", ""], "n": "0.08125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Đánh ngã mục tiêu xung quanh", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Không Phải Viễn Trình, trạng thái Lấy Mình Vì mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 5 mét phạm vi" }], "CoolDownTime": 1, "HeightDiff": "5", "HitCount": "10", "DamageCalculate": { "argv": ["492", "S.Thương Âm", "168", "1", "1", ""], "n": "0.08125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Đánh ngã mục tiêu xung quanh", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Không Phải Viễn Trình, trạng thái Lấy Mình Vì mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 5 mét phạm vi" }], "CoolDownTime": 1, "HeightDiff": "5", "HitCount": "10", "DamageCalculate": { "argv": ["492", "S.Thương Âm", "204", "1", "1", ""], "n": "0.08125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Đánh ngã mục tiêu xung quanh", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Không Phải Viễn Trình, trạng thái Lấy Mình Vì mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 5 mét phạm vi" }], "CoolDownTime": 1, "HeightDiff": "5", "HitCount": "10", "DamageCalculate": { "argv": ["492", "S.Thương Âm", "238", "1", "1", ""], "n": "0.08125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Đánh ngã mục tiêu xung quanh", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Không Phải Viễn Trình, trạng thái Lấy Mình Vì mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 5 mét phạm vi" }], "CoolDownTime": 1, "HeightDiff": "5", "HitCount": "10", "DamageCalculate": { "argv": ["492", "S.Thương Âm", "277", "1", "1", ""], "n": "0.08125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Đánh ngã mục tiêu xung quanh", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Không Phải Viễn Trình, trạng thái Lấy Mình Vì mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 5 mét phạm vi" }], "CoolDownTime": 1, "HeightDiff": "5", "HitCount": "10", "DamageCalculate": { "argv": ["492", "S.Thương Âm", "319", "1", "1", ""], "n": "0.08125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Đánh ngã mục tiêu xung quanh", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Không Phải Viễn Trình, trạng thái Lấy Mình Vì mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 5 mét phạm vi" }], "CoolDownTime": 1, "HeightDiff": "5", "HitCount": "10", "DamageCalculate": { "argv": ["492", "S.Thương Âm", "360", "1", "1", ""], "n": "0.08125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Đánh ngã mục tiêu xung quanh", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Không Phải Viễn Trình, trạng thái Lấy Mình Vì mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 5 mét phạm vi" }], "CoolDownTime": 1, "HeightDiff": "5", "HitCount": "10", "DamageCalculate": { "argv": ["492", "S.Thương Âm", "405", "1", "1", ""], "n": "0.08125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Đánh ngã mục tiêu xung quanh", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Không Phải Viễn Trình, trạng thái Lấy Mình Vì mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 5 mét phạm vi" }], "CoolDownTime": 1, "HeightDiff": "5", "HitCount": "10", "DamageCalculate": { "argv": ["492", "S.Thương Âm", "453", "1", "1", ""], "n": "0.08125", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": "Đánh ngã mục tiêu xung quanh", "consume": [{ "name": "Thời gian ra chiêu", "value": "0 s" }, { "name": "Phạm Vi Mục Tiêu", "value": "Không Phải Viễn Trình, trạng thái Lấy Mình Vì mục tiêu" }, { "name": "Tác Dụng Phạm Vi", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 5 mét phạm vi" }], "CoolDownTime": 1, "HeightDiff": "5", "HitCount": "10", "DamageCalculate": { "argv": ["492", "S.Thương Âm", "500", "1", "1", ""], "n": "0.08125", "arr": ["MeleePower", "MagicPower"] } }];
+const CS_jh_mzmyc02_npc = {
+  skillname,
+  name,
+  nQuality,
+  wuxing,
+  skilltype,
+  lock,
+  Photo,
+  power,
+  data
+};
+export {
+  Photo,
+  data,
+  CS_jh_mzmyc02_npc as default,
+  lock,
+  nQuality,
+  name,
+  power,
+  skillname,
+  skilltype,
+  wuxing
+};

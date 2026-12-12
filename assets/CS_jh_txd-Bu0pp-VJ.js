@@ -1,0 +1,8 @@
+const skilllist = [{ "name": "Lâu tự quyết", "id": "CS_jh_txd01.json", "Photo": "icon/skill/cs_jh_txd01.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Vân tự quyết", "id": "CS_jh_txd02.json", "Photo": "icon/skill/cs_jh_txd02.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "2400", "LockTargetTime": "2400", "LockSrcDist": "0", "LockTargetDist": "-0.21", "SrcDodgeTime": "833", "TargetDodgeTime": "833", "SrcDodgeDist": "0", "TargetDodgeDist": "0.5" } } }, { "name": "Tiệt tự quyết", "id": "CS_jh_txd03.json", "Photo": "icon/skill/cs_jh_txd03.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "hư chiêu", "lock": 0 } }, { "name": "Phách tự quyết", "id": "CS_jh_txd04.json", "Photo": "icon/skill/cs_jh_txd04.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "giá chiêu", "lock": 0 } }, { "name": "Chi tự quyết", "id": "CS_jh_txd05.json", "Photo": "icon/skill/cs_jh_txd05.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Liêu tự quyết", "id": "CS_jh_txd06.json", "Photo": "icon/skill/cs_jh_txd06.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Phiến tự quyết", "id": "CS_jh_txd07.json", "Photo": "icon/skill/cs_jh_txd07.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Thôi tự quyết", "id": "CS_jh_txd08.json", "Photo": "icon/skill/cs_jh_txd08.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0, "isSP": true } }];
+const CS_jh_txd = {
+  skilllist
+};
+export {
+  CS_jh_txd as default,
+  skilllist
+};

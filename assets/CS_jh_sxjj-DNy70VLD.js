@@ -1,0 +1,8 @@
+const skilllist = [{ "name": "Hỏa thường hùng", "id": "CS_jh_sxjj01.json", "Photo": "icon/skill/cs_jh_sxjj01.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Hỏa phần thiên", "id": "CS_jh_sxjj02.json", "Photo": "icon/skill/cs_jh_sxjj02.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "2666", "LockTargetTime": "2666", "LockSrcDist": "4.36", "LockTargetDist": "-0.35", "SrcDodgeTime": "333", "TargetDodgeTime": "333", "SrcDodgeDist": "0", "TargetDodgeDist": "0.5" } } }, { "name": "Phong bất lưu", "id": "CS_jh_sxjj03.json", "Photo": "icon/skill/cs_jh_sxjj03.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Phong phá lãng", "id": "CS_jh_sxjj04.json", "Photo": "icon/skill/cs_jh_sxjj04.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "hư chiêu", "lock": 0 } }, { "name": "Vũ vô gian", "id": "CS_jh_sxjj05.json", "Photo": "icon/skill/cs_jh_sxjj05.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "giá chiêu", "lock": 0 } }, { "name": "Vũ phi hoa", "id": "CS_jh_sxjj06.json", "Photo": "icon/skill/cs_jh_sxjj06.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Điện như huyễn", "id": "CS_jh_sxjj07.json", "Photo": "icon/skill/cs_jh_sxjj07.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "4000", "LockTargetTime": "4000", "LockSrcDist": "7.42", "LockTargetDist": "4", "SrcDodgeTime": "766", "TargetDodgeTime": "766", "SrcDodgeDist": "0", "TargetDodgeDist": "1.5" }, "isSP": true } }];
+const CS_jh_sxjj = {
+  skilllist
+};
+export {
+  CS_jh_sxjj as default,
+  skilllist
+};

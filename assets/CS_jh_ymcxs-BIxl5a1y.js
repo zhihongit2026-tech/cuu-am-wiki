@@ -1,0 +1,8 @@
+const skilllist = [{ "name": "Sắc thụ hồn dữ", "id": "CS_jh_ymcxs01.json", "Photo": "icon/skill/cs_jh_ymcxs01.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Hồn háo thần tang", "id": "CS_jh_ymcxs02.json", "Photo": "icon/skill/cs_jh_ymcxs02.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "3800", "LockTargetTime": "3800", "LockSrcDist": "0.14", "LockTargetDist": "1.17", "SrcDodgeTime": "1600", "TargetDodgeTime": "1600", "SrcDodgeDist": "1.7", "TargetDodgeDist": "2" } } }, { "name": "Câu hồn thực cốt", "id": "CS_jh_ymcxs03.json", "Photo": "icon/skill/cs_jh_ymcxs03.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Chiêu hồn tục phách", "id": "CS_jh_ymcxs04.json", "Photo": "icon/skill/cs_jh_ymcxs04.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "giá chiêu", "lock": 0 } }, { "name": "Đoạt phách truy hồn", "id": "CS_jh_ymcxs05.json", "Photo": "icon/skill/cs_jh_ymcxs05.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Tàn ti đoạn phách", "id": "CS_jh_ymcxs06.json", "Photo": "icon/skill/cs_jh_ymcxs06.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "hư chiêu", "lock": 0 } }, { "name": "Hương tiêu ngọc toái", "id": "CS_jh_ymcxs07.json", "Photo": "icon/skill/cs_jh_ymcxs07.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "5733", "LockTargetTime": "5733", "LockSrcDist": "6.2", "LockTargetDist": "4.02", "SrcDodgeTime": "900", "TargetDodgeTime": "900", "SrcDodgeDist": "2.22", "TargetDodgeDist": "2" }, "isSP": true } }];
+const CS_jh_ymcxs = {
+  skilllist
+};
+export {
+  CS_jh_ymcxs as default,
+  skilllist
+};

@@ -1,0 +1,32 @@
+const skillname = "Vọng huy châu  tán thủ";
+const name = "Toàn mộng vũ";
+const nQuality = "Võ học giang hồ";
+const wuxing = "Thái Cực";
+const skilltype = "Khí chiêu";
+const lock = 0;
+const Photo = "icon/skill/cs_single_wh1.png";
+const power = "";
+const data = [{ "now": "133200", "sum": 0, "desc": 'Lấy múa thúc đẩy mộng, xoay bay mộng vũ. Chọn một đồng đội làm bạn nhảy, cùng nhau đi vào trạng thái<span style="color:#f9fc00">【Toàn Mộng Vũ】</span>. Khi ở trạng thái 【Toàn Mộng Vũ】, sử dụng ba điệu nhảy<span style="color:#f9fc00">【Dục Ẩm Tỳ Bà】</span><span style="color:#f9fc00">【Sa Hải Chi Minh】</span><span style="color:#f9fc00">【Tinh Nguyệt Khai Thiên】</span>kèm hiệu ứng bổ sung:<br><span style="color:#f9fc00">【Dục Ẩm Tỳ Bà】</span>: Khi bắt đầu múa nhận một lá chắn hấp thụ 30% khí huyết tối đa của bản thân, duy trì 5 giây<br><span style="color:#f9fc00">【Sa Hải Chi Minh】</span>: Khi bắt đầu múa bị tấn công, khiến người kích hoạt<span style="color:#FF3030">“Thần Hồn Điên Đảo"</span>(xóa bỏ tất cả<span style="color:#f9fc00">“Huyễn Dục"</span>đồng thời thêm<span style="color:#f9fc00">“Huyễn Diệt"</span>kẻ địch trong phạm vi 8 mét xung quanh và<span style="color:#FF3030">Hôn mê</span>3 giây), khi múa chỉ có thể kích hoạt một lần<br><span style="color:#f9fc00">【Tinh Nguyệt Khai Thiên】</span>: Khi bắt đầu múa mỗi giây hồi phục 2% khí huyết và nội lực tối đa của bản thân<br>Khi múa nếu bạn nhảy vẫn còn trong đội và ở trong phạm vi 15 mét của bản thân, thì bạn nhảy cũng có thể nhận hiệu ứng bổ sung này (sau khi nhận bất kỳ hiệu ứng bổ sung nào, bạn nhảy trong 10 phút không thể nhận lại hiệu ứng bổ sung)<br><span style="color:#f9fc00">【Toàn Mộng Vũ】</span>tối đa duy trì 5 phút, nâng cấp chiêu thức có thể giảm thời gian hồi chiêu chiêu thức', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "46" }, { "name": "Thời gian ra chiêu", "value": "thêm 1 giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Phạm vi 20 mét lấy bản thân làm trung tâm." }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }, { "name": "Dùng Hạn Chế", "value": "【Toàn Mộng Vũ】 Bạn Nhảy Điều Kiện" }], "CoolDownTime": 1200, "HeightDiff": "20", "HitCount": "1", "DamageCalculate": "" }, { "now": "217700", "sum": 133200, "desc": 'Lấy múa thúc đẩy mộng, xoay bay mộng vũ. Chọn một đồng đội làm bạn nhảy, cùng nhau đi vào trạng thái<span style="color:#f9fc00">【Toàn Mộng Vũ】</span>. Khi ở trạng thái 【Toàn Mộng Vũ】, sử dụng ba điệu nhảy<span style="color:#f9fc00">【Dục Ẩm Tỳ Bà】</span><span style="color:#f9fc00">【Sa Hải Chi Minh】</span><span style="color:#f9fc00">【Tinh Nguyệt Khai Thiên】</span>kèm hiệu ứng bổ sung:<br><span style="color:#f9fc00">【Dục Ẩm Tỳ Bà】</span>: Khi bắt đầu múa nhận một lá chắn hấp thụ 30% khí huyết tối đa của bản thân, duy trì 5 giây<br><span style="color:#f9fc00">【Sa Hải Chi Minh】</span>: Khi bắt đầu múa bị tấn công, khiến người kích hoạt<span style="color:#FF3030">“Thần Hồn Điên Đảo"</span>(xóa bỏ tất cả<span style="color:#f9fc00">“Huyễn Dục"</span>đồng thời thêm<span style="color:#f9fc00">“Huyễn Diệt"</span>kẻ địch trong phạm vi 8 mét xung quanh và<span style="color:#FF3030">Hôn mê</span>3 giây), khi múa chỉ có thể kích hoạt một lần<br><span style="color:#f9fc00">【Tinh Nguyệt Khai Thiên】</span>: Khi bắt đầu múa mỗi giây hồi phục 2% khí huyết và nội lực tối đa của bản thân<br>Khi múa nếu bạn nhảy vẫn còn trong đội và ở trong phạm vi 15 mét của bản thân, thì bạn nhảy cũng có thể nhận hiệu ứng bổ sung này (sau khi nhận bất kỳ hiệu ứng bổ sung nào, bạn nhảy trong 10 phút không thể nhận lại hiệu ứng bổ sung)<br><span style="color:#f9fc00">【Toàn Mộng Vũ】</span>tối đa duy trì 5 phút, nâng cấp chiêu thức có thể giảm thời gian hồi chiêu chiêu thức', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "67" }, { "name": "Thời gian ra chiêu", "value": "thêm 1 giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Phạm vi 20 mét lấy bản thân làm trung tâm." }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }, { "name": "Dùng Hạn Chế", "value": "【Toàn Mộng Vũ】 Bạn Nhảy Điều Kiện" }], "CoolDownTime": 900, "HeightDiff": "20", "HitCount": "1", "DamageCalculate": "" }, { "now": "263750", "sum": 350900, "desc": 'Lấy múa thúc đẩy mộng, xoay bay mộng vũ. Chọn một đồng đội làm bạn nhảy, cùng nhau đi vào trạng thái<span style="color:#f9fc00">【Toàn Mộng Vũ】</span>. Khi ở trạng thái 【Toàn Mộng Vũ】, sử dụng ba điệu nhảy<span style="color:#f9fc00">【Dục Ẩm Tỳ Bà】</span><span style="color:#f9fc00">【Sa Hải Chi Minh】</span><span style="color:#f9fc00">【Tinh Nguyệt Khai Thiên】</span>kèm hiệu ứng bổ sung:<br><span style="color:#f9fc00">【Dục Ẩm Tỳ Bà】</span>: Khi bắt đầu múa nhận một lá chắn hấp thụ 30% khí huyết tối đa của bản thân, duy trì 5 giây<br><span style="color:#f9fc00">【Sa Hải Chi Minh】</span>: Khi bắt đầu múa bị tấn công, khiến người kích hoạt<span style="color:#FF3030">“Thần Hồn Điên Đảo"</span>(xóa bỏ tất cả<span style="color:#f9fc00">“Huyễn Dục"</span>đồng thời thêm<span style="color:#f9fc00">“Huyễn Diệt"</span>kẻ địch trong phạm vi 8 mét xung quanh và<span style="color:#FF3030">Hôn mê</span>3 giây), khi múa chỉ có thể kích hoạt một lần<br><span style="color:#f9fc00">【Tinh Nguyệt Khai Thiên】</span>: Khi bắt đầu múa mỗi giây hồi phục 2% khí huyết và nội lực tối đa của bản thân<br>Khi múa nếu bạn nhảy vẫn còn trong đội và ở trong phạm vi 15 mét của bản thân, thì bạn nhảy cũng có thể nhận hiệu ứng bổ sung này (sau khi nhận bất kỳ hiệu ứng bổ sung nào, bạn nhảy trong 10 phút không thể nhận lại hiệu ứng bổ sung)<br><span style="color:#f9fc00">【Toàn Mộng Vũ】</span>tối đa duy trì 5 phút, nâng cấp chiêu thức có thể giảm thời gian hồi chiêu chiêu thức', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "90" }, { "name": "Thời gian ra chiêu", "value": "thêm 1 giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Phạm vi 20 mét lấy bản thân làm trung tâm." }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }, { "name": "Dùng Hạn Chế", "value": "【Toàn Mộng Vũ】 Bạn Nhảy Điều Kiện" }], "CoolDownTime": 600, "HeightDiff": "20", "HitCount": "1", "DamageCalculate": "" }];
+const CS_single_wh1 = {
+  skillname,
+  name,
+  nQuality,
+  wuxing,
+  skilltype,
+  lock,
+  Photo,
+  power,
+  data
+};
+export {
+  Photo,
+  data,
+  CS_single_wh1 as default,
+  lock,
+  nQuality,
+  name,
+  power,
+  skillname,
+  skilltype,
+  wuxing
+};

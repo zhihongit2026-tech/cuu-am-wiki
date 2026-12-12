@@ -1,0 +1,8 @@
+const skilllist = [{ "name": "Đồng tử bái phật", "id": "CS_jh_ttg01.json", "Photo": "icon/skill/cs_jh_ttg01.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "2600", "LockTargetTime": "2600", "LockSrcDist": "0", "LockTargetDist": "0", "SrcDodgeTime": "533", "TargetDodgeTime": "533", "SrcDodgeDist": "0.44", "TargetDodgeDist": "3" } } }, { "name": "Phi nga phó hỏa", "id": "CS_jh_ttg02.json", "Photo": "icon/skill/cs_jh_ttg02.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Kim cương chàng chung", "id": "CS_jh_ttg03.json", "Photo": "icon/skill/cs_jh_ttg03.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Kim đồng kích cổ", "id": "CS_jh_ttg04.json", "Photo": "icon/skill/cs_jh_ttg04.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "hư chiêu", "lock": 0 } }, { "name": "Độc ngưu đấu hổ", "id": "CS_jh_ttg05.json", "Photo": "icon/skill/cs_jh_ttg05.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "La hán bão đỗ", "id": "CS_jh_ttg06.json", "Photo": "icon/skill/cs_jh_ttg06.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "giá chiêu", "lock": 0 } }, { "name": "Bồ đề đạn y", "id": "CS_jh_ttg07.json", "Photo": "icon/skill/cs_jh_ttg07.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "4400", "LockTargetTime": "4400", "LockSrcDist": "7.89", "LockTargetDist": "7.8", "SrcDodgeTime": "900", "TargetDodgeTime": "900", "SrcDodgeDist": "4.34", "TargetDodgeDist": "4.7" }, "isSP": true } }];
+const CS_jh_ttg = {
+  skilllist
+};
+export {
+  CS_jh_ttg as default,
+  skilllist
+};

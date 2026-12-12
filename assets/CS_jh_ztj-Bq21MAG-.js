@@ -1,0 +1,8 @@
+const skilllist = [{ "name": "Thiên môn dịch dịch", "id": "CS_jh_ztj01.json", "Photo": "icon/skill/cs_jh_ztj01.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Tinh chiêm thái ất", "id": "CS_jh_ztj02.json", "Photo": "icon/skill/cs_jh_ztj02.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "1833", "LockTargetTime": "1833", "LockSrcDist": "1.56", "LockTargetDist": "2.47", "SrcDodgeTime": "400", "TargetDodgeTime": "400", "SrcDodgeDist": "0.3", "TargetDodgeDist": "0" } } }, { "name": "Bích lạc tam càn", "id": "CS_jh_ztj03.json", "Photo": "icon/skill/cs_jh_ztj03.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Hoàng đồ tứ hải", "id": "CS_jh_ztj04.json", "Photo": "icon/skill/cs_jh_ztj04.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Ngọc hạm côn luân", "id": "CS_jh_ztj05.json", "Photo": "icon/skill/cs_jh_ztj05.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Thạch lâu phân họa", "id": "CS_jh_ztj06.json", "Photo": "icon/skill/cs_jh_ztj06.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "hư chiêu", "lock": 0 } }, { "name": "Thiên xu địa đông", "id": "CS_jh_ztj07.json", "Photo": "icon/skill/cs_jh_ztj07.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "giá chiêu", "lock": 0 } }, { "name": "Địa kính miểu không", "id": "CS_jh_ztj08.json", "Photo": "icon/skill/cs_jh_ztj08.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0, "isSP": true } }];
+const CS_jh_ztj = {
+  skilllist
+};
+export {
+  CS_jh_ztj as default,
+  skilllist
+};

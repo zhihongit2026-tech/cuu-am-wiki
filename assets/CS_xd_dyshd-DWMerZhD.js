@@ -1,0 +1,8 @@
+const skilllist = [{ "name": "Hồn phi phách đãng", "id": "CS_xd_dyshd01.json", "Photo": "icon/skill/cs_xd_dyshd01.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Quyết ngục đoạn hình", "id": "CS_xd_dyshd02.json", "Photo": "icon/skill/cs_xd_dyshd02.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "1567", "LockTargetTime": "1567", "LockSrcDist": "3.06", "LockTargetDist": "3", "SrcDodgeTime": "1567", "TargetDodgeTime": "1567", "SrcDodgeDist": "3.06", "TargetDodgeDist": "4" } } }, { "name": "Nhiếp uy thiện thế", "id": "CS_xd_dyshd03.json", "Photo": "icon/skill/cs_xd_dyshd03.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "giá chiêu", "lock": 0 } }, { "name": "Thiên địa tru lục", "id": "CS_xd_dyshd04.json", "Photo": "icon/skill/cs_xd_dyshd04.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "hư chiêu", "lock": 0 } }, { "name": "Phòng tâm nhiếp hành", "id": "CS_xd_dyshd05.json", "Photo": "icon/skill/cs_xd_dyshd05.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Hồn lao mộng đoạn", "id": "CS_xd_dyshd06.json", "Photo": "icon/skill/cs_xd_dyshd06.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "A tị địa ngục", "id": "CS_xd_dyshd07.json", "Photo": "icon/skill/cs_xd_dyshd07.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "4233", "LockTargetTime": "4233", "LockSrcDist": "1.58", "LockTargetDist": "1.93", "SrcDodgeTime": "733", "TargetDodgeTime": "733", "SrcDodgeDist": "1.07", "TargetDodgeDist": "1" }, "isSP": true } }];
+const CS_xd_dyshd = {
+  skilllist
+};
+export {
+  CS_xd_dyshd as default,
+  skilllist
+};

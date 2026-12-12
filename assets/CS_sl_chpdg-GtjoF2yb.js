@@ -1,0 +1,8 @@
+const skilllist = [{ "name": "Phật niệm tam thiên", "id": "CS_sl_chpdg01.json", "Photo": "icon/skill/cs_sl_chpdg01.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Phần thiên cứu thế", "id": "CS_sl_chpdg02.json", "Photo": "icon/skill/cs_sl_chpdg02.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Cực nhạc phật âm", "id": "CS_sl_chpdg03.json", "Photo": "icon/skill/cs_sl_chpdg03.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "giá chiêu", "lock": 0 } }, { "name": "Tịnh thổ từ hàng", "id": "CS_sl_chpdg04.json", "Photo": "icon/skill/cs_sl_chpdg04.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Quan âm thùy mục", "id": "CS_sl_chpdg05.json", "Photo": "icon/skill/cs_sl_chpdg05.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "3200", "LockTargetTime": "3200", "LockSrcDist": "3.67", "LockTargetDist": "1.98", "SrcDodgeTime": "367", "TargetDodgeTime": "367", "SrcDodgeDist": "1.26", "TargetDodgeDist": "0.5" } } }, { "name": "Lôi âm chấn phạn", "id": "CS_sl_chpdg06.json", "Photo": "icon/skill/cs_sl_chpdg06.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "hư chiêu", "lock": 0 } }, { "name": "Ngũ uẩn giai không", "id": "CS_sl_chpdg07.json", "Photo": "icon/skill/cs_sl_chpdg07.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Phổ độ chúng sinh", "id": "CS_sl_chpdg08.json", "Photo": "icon/skill/cs_sl_chpdg08.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0, "isSP": true } }];
+const CS_sl_chpdg = {
+  skilllist
+};
+export {
+  CS_sl_chpdg as default,
+  skilllist
+};

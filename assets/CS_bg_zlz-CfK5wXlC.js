@@ -1,0 +1,8 @@
+const skilllist = [{ "name": "Lượng Thể Tài Y", "id": "CS_bg_zlz01.json", "Photo": "icon/skill/cs_bg_zlz01.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Thiêu Đăng Dạ Tú", "id": "CS_bg_zlz02.json", "Photo": "icon/skill/cs_bg_zlz02.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "2900", "LockTargetTime": "2900", "LockSrcDist": "0.19", "LockTargetDist": "0.15", "SrcDodgeTime": "500", "TargetDodgeTime": "500", "SrcDodgeDist": "0.11", "TargetDodgeDist": "1" } } }, { "name": "Phùng Cùng Bổ Khuyết", "id": "CS_bg_zlz03.json", "Photo": "icon/skill/cs_bg_zlz03.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Chức Võng La Tước", "id": "CS_bg_zlz04.json", "Photo": "icon/skill/cs_bg_zlz04.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Đoạn Tuyến Vô Ngân", "id": "CS_bg_zlz05.json", "Photo": "icon/skill/cs_bg_zlz05.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0, "isSP": true } }, { "name": "Thu Châm Mạch Tuyến", "id": "CS_bg_zlz06.json", "Photo": "icon/skill/cs_bg_zlz06.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Cẩm Lý Tàng Châm", "id": "CS_bg_zlz07.json", "Photo": "icon/skill/cs_bg_zlz07.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "hư chiêu", "lock": 0 } }, { "name": "Xuyên Châm Dẫn Tuyến", "id": "CS_bg_zlz08.json", "Photo": "icon/skill/cs_bg_zlz08.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "giá chiêu", "lock": 0 } }];
+const CS_bg_zlz = {
+  skilllist
+};
+export {
+  CS_bg_zlz as default,
+  skilllist
+};

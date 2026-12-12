@@ -1,0 +1,32 @@
+const skillname = "Công Mộc Pháp Thức";
+const name = "Bát tiên quá hải";
+const nQuality = "Thô thiển công phu";
+const wuxing = "Thái Cực";
+const skilltype = "thực chiêu";
+const lock = 0;
+const Photo = "icon/skill/cs_wqb_gmfs08.png";
+const power = "";
+const data = [{ "now": "116550", "sum": 0, "desc": 'Bát tiên quá hải, các hiển thần thông. Bản thân nhảy lên không trung và có thể tự do di chuyển<br>Khi chiêu thức nhảy lên ở trạng thái <span style="color:#f9fc00">Hoàng Bá Thể</span><br>Nâng cấp chiêu thức có thể giảm tiêu hao nộ khí', "consume": [{ "name": "Tiêu hao Nộ Khí", "value": "65" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }], "CoolDownTime": 20, "DamageCalculate": "" }, { "now": "190450", "sum": 116550, "desc": 'Bát tiên quá hải, các hiển thần thông. Bản thân nhảy lên không trung và có thể tự do di chuyển<br>Khi chiêu thức nhảy lên ở trạng thái <span style="color:#f9fc00">Hoàng Bá Thể</span><br>Nâng cấp chiêu thức có thể giảm tiêu hao nộ khí', "consume": [{ "name": "Tiêu hao Nộ Khí", "value": "60" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }], "CoolDownTime": 20, "DamageCalculate": "" }, { "now": "230800", "sum": 307e3, "desc": 'Bát tiên quá hải, các hiển thần thông. Bản thân nhảy lên không trung và có thể tự do di chuyển<br>Khi chiêu thức nhảy lên ở trạng thái <span style="color:#f9fc00">Hoàng Bá Thể</span><br>Nâng cấp chiêu thức có thể giảm tiêu hao nộ khí', "consume": [{ "name": "Tiêu hao Nộ Khí", "value": "59" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }], "CoolDownTime": 20, "DamageCalculate": "" }, { "now": "341550", "sum": 537800, "desc": 'Bát tiên quá hải, các hiển thần thông. Bản thân nhảy lên không trung và có thể tự do di chuyển<br>Khi chiêu thức nhảy lên ở trạng thái <span style="color:#f9fc00">Hoàng Bá Thể</span><br>Nâng cấp chiêu thức có thể giảm tiêu hao nộ khí', "consume": [{ "name": "Tiêu hao Nộ Khí", "value": "58" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }], "CoolDownTime": 20, "DamageCalculate": "" }, { "now": "495250", "sum": 879350, "desc": 'Bát tiên quá hải, các hiển thần thông. Bản thân nhảy lên không trung và có thể tự do di chuyển<br>Khi chiêu thức nhảy lên ở trạng thái <span style="color:#f9fc00">Hoàng Bá Thể</span><br>Nâng cấp chiêu thức có thể giảm tiêu hao nộ khí', "consume": [{ "name": "Tiêu hao Nộ Khí", "value": "57" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }], "CoolDownTime": 20, "DamageCalculate": "" }, { "now": "547500", "sum": 1374600, "desc": 'Bát tiên quá hải, các hiển thần thông. Bản thân nhảy lên không trung và có thể tự do di chuyển<br>Khi chiêu thức nhảy lên ở trạng thái <span style="color:#f9fc00">Hoàng Bá Thể</span><br>Nâng cấp chiêu thức có thể giảm tiêu hao nộ khí', "consume": [{ "name": "Tiêu hao Nộ Khí", "value": "56" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }], "CoolDownTime": 20, "DamageCalculate": "" }, { "now": "638350", "sum": 1922100, "desc": 'Bát tiên quá hải, các hiển thần thông. Bản thân nhảy lên không trung và có thể tự do di chuyển<br>Khi chiêu thức nhảy lên ở trạng thái <span style="color:#f9fc00">Hoàng Bá Thể</span><br>Nâng cấp chiêu thức có thể giảm tiêu hao nộ khí', "consume": [{ "name": "Tiêu hao Nộ Khí", "value": "55" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }], "CoolDownTime": 20, "DamageCalculate": "" }, { "now": "729200", "sum": 2560450, "desc": 'Bát tiên quá hải, các hiển thần thông. Bản thân nhảy lên không trung và có thể tự do di chuyển<br>Khi chiêu thức nhảy lên ở trạng thái <span style="color:#f9fc00">Hoàng Bá Thể</span><br>Nâng cấp chiêu thức có thể giảm tiêu hao nộ khí', "consume": [{ "name": "Tiêu hao Nộ Khí", "value": "54" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }], "CoolDownTime": 20, "DamageCalculate": "" }, { "now": "820050", "sum": 3289650, "desc": 'Bát tiên quá hải, các hiển thần thông. Bản thân nhảy lên không trung và có thể tự do di chuyển<br>Khi chiêu thức nhảy lên ở trạng thái <span style="color:#f9fc00">Hoàng Bá Thể</span><br>Nâng cấp chiêu thức có thể giảm tiêu hao nộ khí', "consume": [{ "name": "Tiêu hao Nộ Khí", "value": "53" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }], "CoolDownTime": 20, "DamageCalculate": "" }, { "now": "910900", "sum": 4109700, "desc": 'Bát tiên quá hải, các hiển thần thông. Bản thân nhảy lên không trung và có thể tự do di chuyển<br>Khi chiêu thức nhảy lên ở trạng thái <span style="color:#f9fc00">Hoàng Bá Thể</span><br>Nâng cấp chiêu thức có thể giảm tiêu hao nộ khí', "consume": [{ "name": "Tiêu hao Nộ Khí", "value": "52" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }], "CoolDownTime": 20, "DamageCalculate": "" }, { "now": "1066100", "sum": 5020600, "desc": 'Bát tiên quá hải, các hiển thần thông. Bản thân nhảy lên không trung và có thể tự do di chuyển<br>Khi chiêu thức nhảy lên ở trạng thái <span style="color:#f9fc00">Hoàng Bá Thể</span><br>Nâng cấp chiêu thức có thể giảm tiêu hao nộ khí', "consume": [{ "name": "Tiêu hao Nộ Khí", "value": "51" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }], "CoolDownTime": 20, "DamageCalculate": "" }, { "now": 0, "sum": 6086700, "desc": 'Bát tiên quá hải, các hiển thần thông. Bản thân nhảy lên không trung và có thể tự do di chuyển<br>Khi chiêu thức nhảy lên ở trạng thái <span style="color:#f9fc00">Hoàng Bá Thể</span><br>Nâng cấp chiêu thức có thể giảm tiêu hao nộ khí', "consume": [{ "name": "Tiêu hao Nộ Khí", "value": "50" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Chỉ định mục tiêu" }], "CoolDownTime": 20, "DamageCalculate": "" }];
+const CS_wqb_gmfs08 = {
+  skillname,
+  name,
+  nQuality,
+  wuxing,
+  skilltype,
+  lock,
+  Photo,
+  power,
+  data
+};
+export {
+  Photo,
+  data,
+  CS_wqb_gmfs08 as default,
+  lock,
+  nQuality,
+  name,
+  power,
+  skillname,
+  skilltype,
+  wuxing
+};

@@ -1,0 +1,112 @@
+
+.app-container[data-v-7e771308] { height: 100vh; background: #f1f1f1; display: flex; flex-direction: column; font-family: sans-serif; color: #333;
+}
+.nav-bar[data-v-7e771308] { background: #333; color: white; padding: 15px; display: flex; align-items: center;
+}
+.back-btn[data-v-7e771308] { cursor: pointer; color: #ff8f00; width: 80px; font-weight: bold;
+}
+.nav-title[data-v-7e771308] { flex: 1; text-align: center; font-weight: bold; margin-right: 80px;
+}
+.main-layout[data-v-7e771308] { display: flex; flex: 1; overflow: hidden;
+}
+.skill-sidebar[data-v-7e771308] { width: 90px; background: #e0e0e0; overflow-y: auto; border-right: 1px solid #ccc;
+}
+.sidebar-item[data-v-7e771308] { padding: 12px 5px; display: flex; flex-direction: column; align-items: center; border-bottom: 1px solid #d0d0d0; opacity: 0.7; cursor: pointer; transition: 0.2s;
+}
+.sidebar-item[data-v-7e771308]:hover { opacity: 1;
+}
+.sidebar-item.active[data-v-7e771308] { background: #fff; opacity: 1; border-left: 4px solid #ff8f00;
+}
+.icon-wrapper[data-v-7e771308] { position: relative; width: 44px; height: 44px;
+}
+.skill-icon[data-v-7e771308] { width: 100%; height: 100%; border-radius: 6px; border: 1px solid #bbb;
+}
+
+/* CSS KHUNG CHỨA TAG XẾP DỌC */
+.tag-container[data-v-7e771308] {
+  position: absolute;
+  bottom: -6px;
+  right: -6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-items: flex-end; /* Căn lề phải */
+  z-index: 2;
+}
+.type-tag[data-v-7e771308] { 
+  font-size: 9px; 
+  padding: 2px 5px; 
+  border-radius: 4px; 
+  color: white; 
+  font-weight: bold; 
+  box-shadow: 0 1px 3px rgba(0,0,0,0.5);
+  text-shadow: 0 1px 1px rgba(0,0,0,0.5);
+  line-height: 1;
+}
+
+/* MÀU TAG THEO YÊU CẦU */
+.type-thuc[data-v-7e771308] { background: #d32f2f;
+} /* Đỏ: Thực chiêu */
+.type-hu[data-v-7e771308] { background: #1976d2;
+}   /* Xanh lam: Hư chiêu */
+.type-gia[data-v-7e771308] { background: #388e3c;
+}  /* Xanh lá: Giá chiêu */
+.type-khi[data-v-7e771308] { background: #757575;
+}  /* Xám: Khí chiêu */
+.type-no[data-v-7e771308] { background: #fbc02d; color: #333; text-shadow: none;
+} /* Vàng: Nộ chiêu */
+.type-an[data-v-7e771308] { background: #8e24aa;
+}   /* Tím: Chiêu ẩn */
+.type-ky[data-v-7e771308] { background: #00897b;
+}   /* Xanh ngọc: Võ kỹ */
+.type-default[data-v-7e771308] { background: #555;
+} /* Xám đậm: Không xác định */
+.skill-label[data-v-7e771308] { font-size: 10px; margin-top: 7px; color: #555; text-align: center; width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: bold;}
+.detail-content[data-v-7e771308] { flex: 1; overflow-y: auto; padding: 12px;
+}
+.base-card[data-v-7e771308] { background: #fff; border-radius: 8px; margin-bottom: 12px; padding: 15px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); border: 1px solid #eee;
+}
+.card-title[data-v-7e771308] { font-size: 0.8em; font-weight: bold; color: #888; border-bottom: 1px solid #eee; padding-bottom: 8px; margin-bottom: 12px; text-transform: uppercase;
+}
+.input-grid[data-v-7e771308] { display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+}
+.input-item[data-v-7e771308] { display: flex; flex-direction: column; gap: 4px;
+}
+.input-item label[data-v-7e771308] { font-size: 0.75em; font-weight: bold;
+}
+.input-item input[data-v-7e771308], .input-item select[data-v-7e771308] { padding: 6px; border: 1px solid #ddd; border-radius: 4px; font-size: 0.9em; outline: none; transition: border-color 0.2s;
+}
+.input-item input[data-v-7e771308]:focus { border-color: #ff8f00;
+}
+.dual-input[data-v-7e771308] { display: flex; gap: 5px;
+}
+.dual-input input[data-v-7e771308] { width: 50%;
+}
+.description-card[data-v-7e771308] { background: #333; color: #eee; border-radius: 8px; padding: 20px; margin-bottom: 12px; line-height: 1.7; box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+}
+.skill-header[data-v-7e771308] { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; border-bottom: 1px solid #555; padding-bottom: 10px;
+}
+.s-name[data-v-7e771308] { margin: 0; font-size: 1.3em; color: #fff;
+}
+.s-quality[data-v-7e771308] { font-size: 0.8em; color: #ff8f00; margin-left: 10px; font-weight: bold;
+}
+.s-stars[data-v-7e771308] { color: #fbc02d; letter-spacing: 2px;
+}
+.skill-desc-body[data-v-7e771308] { font-size: 0.95em;
+}
+.stat-row[data-v-7e771308] { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #f9f9f9; font-size: 0.9em;
+}
+.stat-row[data-v-7e771308]:last-child { border-bottom: none;
+}
+.value[data-v-7e771308] { font-weight: bold;
+}
+.loading-screen[data-v-7e771308] { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; color: #999;
+}
+.spinner[data-v-7e771308] { width: 30px; height: 30px; border: 3px solid #f3f3f3; border-top: 3px solid #ff8f00; border-radius: 50%; animation: spin-7e771308 1s linear infinite; margin-bottom: 10px;
+}
+@keyframes spin-7e771308 {
+0% { transform: rotate(0deg);
+}
+100% { transform: rotate(360deg);
+}
+}

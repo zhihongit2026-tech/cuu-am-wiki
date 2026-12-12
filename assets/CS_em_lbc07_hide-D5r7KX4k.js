@@ -1,0 +1,32 @@
+const skillname = "Ly Biệt Thích";
+const name = "Ly Thế Tuyệt Tục (Biến chiêu)";
+const nQuality = "Thô thiển công phu";
+const wuxing = "Thái Cực";
+const skilltype = "thực chiêu";
+const lock = 0;
+const Photo = "icon/skill/cs_em_lbc07_hide.png";
+const power = "";
+const data = [{ "now": 0, "sum": 0, "desc": 'Ý cảnh biệt ly, gây {@0:伤害包} lên mục tiêu; Khi chiêu đánh trúng kẻ địch chưa đỡ đòn, có thể thêm 1 tầng <span style="color:#FFAE00">“Ly Sầu”</span> cho chúng và bản thân nhận 1 tầng trạng thái <span style="color:#FFAE00">“Ly Đa Hội Thiểu”</span>.', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "3" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 20 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }, { "name": "Dùng Hạn Chế", "value": "Cần dùng Song Thích" }], "CoolDownTime": 8, "HeightDiff": "20", "HitCount": "1", "DamageCalculate": { "argv": ["493", "S.Thương ngoại công", "202", "1", "1", ""], "n": "0.195", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": 'Ý cảnh biệt ly, gây {@0:伤害包} lên mục tiêu; Khi chiêu đánh trúng kẻ địch chưa đỡ đòn, có thể thêm 1 tầng <span style="color:#FFAE00">“Ly Sầu”</span> cho chúng và bản thân nhận 1 tầng trạng thái <span style="color:#FFAE00">“Ly Đa Hội Thiểu”</span>.', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "7" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 20 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }, { "name": "Dùng Hạn Chế", "value": "Cần dùng Song Thích" }], "CoolDownTime": 8, "HeightDiff": "20", "HitCount": "1", "DamageCalculate": { "argv": ["493", "S.Thương ngoại công", "245", "1", "1", ""], "n": "0.195", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": 'Ý cảnh biệt ly, gây {@0:伤害包} lên mục tiêu; Khi chiêu đánh trúng kẻ địch chưa đỡ đòn, có thể thêm 1 tầng <span style="color:#FFAE00">“Ly Sầu”</span> cho chúng và bản thân nhận 1 tầng trạng thái <span style="color:#FFAE00">“Ly Đa Hội Thiểu”</span>.', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "10" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 20 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }, { "name": "Dùng Hạn Chế", "value": "Cần dùng Song Thích" }], "CoolDownTime": 8, "HeightDiff": "20", "HitCount": "1", "DamageCalculate": { "argv": ["493", "S.Thương ngoại công", "286", "1", "1", ""], "n": "0.195", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": 'Ý cảnh biệt ly, gây {@0:伤害包} lên mục tiêu; Khi chiêu đánh trúng kẻ địch chưa đỡ đòn, có thể thêm 1 tầng <span style="color:#FFAE00">“Ly Sầu”</span> cho chúng và bản thân nhận 1 tầng trạng thái <span style="color:#FFAE00">“Ly Đa Hội Thiểu”</span>.', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "14" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 20 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }, { "name": "Dùng Hạn Chế", "value": "Cần dùng Song Thích" }], "CoolDownTime": 8, "HeightDiff": "20", "HitCount": "1", "DamageCalculate": { "argv": ["493", "S.Thương ngoại công", "332", "1", "1", ""], "n": "0.195", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": 'Ý cảnh biệt ly, gây {@0:伤害包} lên mục tiêu; Khi chiêu đánh trúng kẻ địch chưa đỡ đòn, có thể thêm 1 tầng <span style="color:#FFAE00">“Ly Sầu”</span> cho chúng và bản thân nhận 1 tầng trạng thái <span style="color:#FFAE00">“Ly Đa Hội Thiểu”</span>.', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "18" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 20 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }, { "name": "Dùng Hạn Chế", "value": "Cần dùng Song Thích" }], "CoolDownTime": 8, "HeightDiff": "20", "HitCount": "1", "DamageCalculate": { "argv": ["493", "S.Thương ngoại công", "383", "1", "1", ""], "n": "0.195", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": 'Ý cảnh biệt ly, gây {@0:伤害包} lên mục tiêu; Khi chiêu đánh trúng kẻ địch chưa đỡ đòn, có thể thêm 1 tầng <span style="color:#FFAE00">“Ly Sầu”</span> cho chúng và bản thân nhận 1 tầng trạng thái <span style="color:#FFAE00">“Ly Đa Hội Thiểu”</span>.', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "21" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 20 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }, { "name": "Dùng Hạn Chế", "value": "Cần dùng Song Thích" }], "CoolDownTime": 8, "HeightDiff": "20", "HitCount": "1", "DamageCalculate": { "argv": ["493", "S.Thương ngoại công", "432", "1", "1", ""], "n": "0.195", "arr": ["MeleePower", "MagicPower"] } }, { "now": 0, "sum": 0, "desc": 'Ý cảnh biệt ly, gây {@0:伤害包} lên mục tiêu; Khi chiêu đánh trúng kẻ địch chưa đỡ đòn, có thể thêm 1 tầng <span style="color:#FFAE00">“Ly Sầu”</span> cho chúng và bản thân nhận 1 tầng trạng thái <span style="color:#FFAE00">“Ly Đa Hội Thiểu”</span>.', "consume": [{ "name": "Tiêu hao Nội Lực", "value": "26" }, { "name": "Thời gian ra chiêu", "value": "0.5 Giây" }, { "name": "Phạm Vi Mục Tiêu", "value": "Lấy Mình Làm Tâm Điểm Bán Kính 20 mét phạm vi" }, { "name": "Tác Dụng Phạm Vi", "value": "Không Phải Phạm Vi Kỹ Năng Vẻn Vẹn Ảnh Hưởng Tác Dụng mục tiêu" }, { "name": "Dùng Hạn Chế", "value": "Cần dùng Song Thích" }], "CoolDownTime": 8, "HeightDiff": "20", "HitCount": "1", "DamageCalculate": { "argv": ["493", "S.Thương ngoại công", "486", "1", "1", ""], "n": "0.195", "arr": ["MeleePower", "MagicPower"] } }];
+const CS_em_lbc07_hide = {
+  skillname,
+  name,
+  nQuality,
+  wuxing,
+  skilltype,
+  lock,
+  Photo,
+  power,
+  data
+};
+export {
+  Photo,
+  data,
+  CS_em_lbc07_hide as default,
+  lock,
+  nQuality,
+  name,
+  power,
+  skillname,
+  skilltype,
+  wuxing
+};

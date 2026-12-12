@@ -1,0 +1,130 @@
+
+/* CSS cơ bản cho toàn ứng dụng */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f1f1f1;
+}
+.top-nav {
+  background-color: #333;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.top-nav h2 { margin: 0;
+}
+.nav-btn {
+  color: #fff;
+  text-decoration: none;
+  background: #4CAF50;
+  padding: 8px 15px;
+  border-radius: 4px;
+}
+.content {
+  padding: 20px;
+}
+
+/* CSS GỐC */
+.home-container[data-v-dcd368ab] { 
+  padding: 40px 20px; 
+  text-align: center; 
+  font-family: sans-serif;
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+.main-title[data-v-dcd368ab] { 
+  color: #333; 
+  font-size: 2.5em; 
+  margin-bottom: 30px; 
+  text-transform: uppercase; 
+  letter-spacing: 2px;
+}
+.menu-grid[data-v-dcd368ab] { 
+  display: grid; 
+  /* Chỉnh lại để chứa đẹp 4 ô (chia 2 cột trên màn hình nhỏ, 4 cột màn to) */
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+  gap: 20px; 
+  max-width: 1000px; 
+  margin: 0 auto;
+}
+.menu-card[data-v-dcd368ab] { 
+  display: block; 
+  text-decoration: none; 
+  color: white; 
+  padding: 30px 20px; 
+  border-radius: 12px; 
+  transition: all 0.3s ease; 
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.menu-card h2[data-v-dcd368ab] { margin: 0 0 10px 0; font-size: 1.6em; text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+.menu-card p[data-v-dcd368ab] { margin: 0; font-size: 0.95em; opacity: 0.9;
+}
+
+/* MÀU CHO CÁC THẺ MENU */
+.school-bg[data-v-dcd368ab] { background: linear-gradient(135deg, #4a148c, #311b92);
+}
+.school-bg[data-v-dcd368ab]:hover { transform: translateY(-5px); box-shadow: 0 8px 15px rgba(74, 20, 140, 0.4);
+}
+.neigong-bg[data-v-dcd368ab] { background: linear-gradient(135deg, #d32f2f, #b71c1c);
+}
+.neigong-bg[data-v-dcd368ab]:hover { transform: translateY(-5px); box-shadow: 0 8px 15px rgba(211, 47, 47, 0.4);
+}
+.jingmai-bg[data-v-dcd368ab] { background: linear-gradient(135deg, #1976d2, #0d47a1);
+}
+.jingmai-bg[data-v-dcd368ab]:hover { transform: translateY(-5px); box-shadow: 0 8px 15px rgba(25, 118, 210, 0.4);
+}
+.wuxue-bg[data-v-dcd368ab] { background: linear-gradient(135deg, #e65100, #ff8f00);
+}
+.wuxue-bg[data-v-dcd368ab]:hover { transform: translateY(-5px); box-shadow: 0 8px 15px rgba(230, 81, 0, 0.4);
+}
+
+/* THANH TÌM KIẾM */
+.search-box[data-v-dcd368ab] {
+  max-width: 600px;
+  margin: 0 auto 40px auto;
+}
+.search-input[data-v-dcd368ab] {
+  width: 100%;
+  padding: 15px 25px;
+  font-size: 1.1em;
+  border-radius: 30px;
+  border: 2px solid #ddd;
+  outline: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+.search-input[data-v-dcd368ab]:focus {
+  border-color: #ff8f00;
+  box-shadow: 0 4px 15px rgba(255, 143, 0, 0.2);
+}
+
+/* KẾT QUẢ TÌM KIẾM */
+.search-results[data-v-dcd368ab] { max-width: 1000px; margin: 0 auto;
+}
+.result-title[data-v-dcd368ab] { color: #555; margin-bottom: 20px;
+}
+.result-grid[data-v-dcd368ab] { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 15px;
+}
+.result-card[data-v-dcd368ab] {
+  background: white; border-radius: 10px; padding: 15px; cursor: pointer;
+  border: 1px solid #ddd; position: relative; transition: 0.2s;
+}
+.result-card[data-v-dcd368ab]:hover { border-color: #ff8f00; transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.result-icon[data-v-dcd368ab] { width: 50px; height: 50px; border-radius: 8px; margin-bottom: 10px;
+}
+.result-name[data-v-dcd368ab] { font-size: 0.9em; font-weight: bold; color: #333; margin-bottom: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.result-school[data-v-dcd368ab] { font-size: 0.75em; color: #777;
+}
+.badge[data-v-dcd368ab] { position: absolute; top: 5px; right: 5px; font-size: 10px; padding: 3px 6px; border-radius: 4px; color: white; font-weight: bold;
+}
+.badge.wuxue[data-v-dcd368ab] { background: #e65100;
+}
+.badge.neigong[data-v-dcd368ab] { background: #d32f2f;
+}
+.no-result[data-v-dcd368ab] { color: #d32f2f; font-weight: bold; padding: 30px;
+}

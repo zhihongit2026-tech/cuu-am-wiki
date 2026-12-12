@@ -1,0 +1,8 @@
+const skilllist = [{ "name": "Lực phách hoa sơn", "id": "CS_jlqj_zfd01.json", "Photo": "icon/skill/wx_jl_zfd05.png", "skill_var": { "wuxing": "Cương", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Khoái đao loạn ma", "id": "CS_jlqj_zfd02.json", "Photo": "icon/skill/wx_jl_zfd02.png", "skill_var": { "wuxing": "Cương", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "1100", "LockTargetTime": "1100", "LockSrcDist": "3.07", "LockTargetDist": "2.5", "SrcDodgeTime": "1066", "TargetDodgeTime": "1066", "SrcDodgeDist": "3.07", "TargetDodgeDist": "4.5" } } }, { "name": "Long quyển phong vân", "id": "CS_jlqj_zfd03.json", "Photo": "icon/skill/wx_jl_zfd01.png", "skill_var": { "wuxing": "Cương", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Nhất đao lưỡng đoạn", "id": "CS_jlqj_zfd04.json", "Photo": "icon/skill/wx_jl_zfd06.png", "skill_var": { "wuxing": "Cương", "skilltype": "Hư chiêu", "lock": 0 } }, { "name": "Truy tinh cản nguyệt", "id": "CS_jlqj_zfd05.json", "Photo": "icon/skill/wx_jl_zfd03.png", "skill_var": { "wuxing": "Cương", "skilltype": "Giá chiêu", "lock": 0 } }, { "name": "Bát phương phong vũ", "id": "CS_jlqj_zfd06.json", "Photo": "icon/skill/wx_jl_zfd04.png", "skill_var": { "wuxing": "Cương", "skilltype": "thực chiêu", "lock": 0, "isSP": true } }, { "name": "Trục điện truy phong", "id": "CS_jlqj_zfd07.json", "Photo": "icon/skill/wx_jy0705.png", "skill_var": { "wuxing": "Cương", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Trục điện truy phong （Cấp độkhông trung)", "id": "CS_jlqj_zfd07_sky.json", "Photo": "icon/skill/wx_jy0705.png", "skill_var": { "wuxing": "Cương", "skilltype": "thực chiêu", "lock": 0, "typestr": "Không trung" } }];
+const CS_jlqj_zfd = {
+  skilllist
+};
+export {
+  CS_jlqj_zfd as default,
+  skilllist
+};

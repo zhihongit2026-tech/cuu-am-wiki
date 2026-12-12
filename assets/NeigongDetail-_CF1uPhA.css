@@ -1,0 +1,71 @@
+
+.app-container[data-v-d691877f] { height: 100vh; background: #f2f2f2; display: flex; flex-direction: column; font-family: -apple-system, sans-serif;
+}
+.nav-bar[data-v-d691877f] { background: #333; color: white; padding: 15px; display: flex; align-items: center;
+}
+.back-btn[data-v-d691877f] { cursor: pointer; color: #ff8f00; font-weight: bold; width: 80px;
+}
+.nav-title[data-v-d691877f] { flex: 1; text-align: center; font-weight: bold; margin-right: 80px;
+}
+.scroll-content[data-v-d691877f] { flex: 1; overflow-y: auto; padding: 10px;
+}
+.base-card[data-v-d691877f] { background: #fff; border-radius: 8px; margin-bottom: 12px; border: 1px solid #ddd; box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+.card-title[data-v-d691877f] { font-size: 12px; font-weight: bold; padding: 10px 15px; background: #f9f9f9; border-bottom: 1px solid #eee; color: #8d0d0d;
+}
+
+/* Profile Section */
+.info-card[data-v-d691877f] { padding: 15px;
+}
+.main-profile[data-v-d691877f] { display: flex; align-items: center; margin-bottom: 10px;
+}
+.ng-icon[data-v-d691877f] { width: 52px; height: 52px; border-radius: 6px; margin-right: 12px; border: 1px solid #ddd;
+}
+.ng-name[data-v-d691877f] { margin: 0; font-size: 1.2em; color: #222;
+}
+.tag[data-v-d691877f] { padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: bold; margin-right: 5px;
+}
+.tag-school[data-v-d691877f] { background: #e3f2fd; color: #1565c0;
+}
+.tag-element.阴柔[data-v-d691877f] { background: #e8eaf6; color: #3f51b5;
+}
+.tag-element.阳刚[data-v-d691877f] { background: #ffebee; color: #d32f2f;
+}
+.ng-summary[data-v-d691877f] { font-size: 13px; color: #666; line-height: 1.6; border-top: 1px dashed #eee; margin-top: 10px; padding-top: 10px;
+}
+
+/* Wiki Table Style */
+.wiki-table[data-v-d691877f] { width: 100%; border-collapse: collapse;
+}
+.wiki-table th[data-v-d691877f] { font-size: 10px; color: #999; padding: 10px 15px; text-align: left; border-bottom: 1px solid #eee; background: #fafafa;
+}
+.wiki-table td[data-v-d691877f] { padding: 12px 15px; font-size: 13px; border-bottom: 1px solid #f9f9f9;
+}
+.wiki-table tr[data-v-d691877f]:nth-child(even) { background: #fdfdfd;
+}
+.s-label[data-v-d691877f] { color: #555; font-weight: 500;
+}
+.s-base[data-v-d691877f] { color: #2e7d32; font-weight: bold;
+}
+.s-max[data-v-d691877f] { color: #1565c0; font-weight: bold;
+}
+.s-val-fixed[data-v-d691877f] { color: #333; font-weight: bold;
+}
+.txt-center[data-v-d691877f] { text-align: center;
+}
+.txt-right[data-v-d691877f] { text-align: right;
+}
+
+/* Helpers */
+.level-row[data-v-d691877f] { display: flex; justify-content: space-between; align-items: center; padding: 12px 15px;
+}
+.level-select[data-v-d691877f] { padding: 4px 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 13px;
+}
+.buffer-content[data-v-d691877f] { padding: 15px; font-size: 13px; line-height: 1.7; color: #333;
+}
+.cost-row[data-v-d691877f] { display: flex; justify-content: space-between; padding: 10px 15px; font-size: 13px; border-bottom: 1px solid #f9f9f9;
+}
+.c-red[data-v-d691877f] { color: #d32f2f;
+}
+.loading-screen[data-v-d691877f] { height: 100vh; display: flex; justify-content: center; align-items: center; color: #999;
+}

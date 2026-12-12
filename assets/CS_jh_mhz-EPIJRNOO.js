@@ -1,0 +1,8 @@
+const skilllist = [{ "name": "Thanh minh thùy sí", "id": "CS_jh_mhz01.json", "Photo": "icon/skill/cs_jh_mhz01.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Sưu hồn lệ nhận", "id": "CS_jh_mhz02.json", "Photo": "icon/skill/cs_jh_mhz02.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "hư chiêu", "lock": 0 } }, { "name": "Minh minh trọng tuyền", "id": "CS_jh_mhz03.json", "Photo": "icon/skill/cs_jh_mhz03.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "2866", "LockTargetTime": "2866", "LockSrcDist": "6.99", "LockTargetDist": "7.24", "SrcDodgeTime": "500", "TargetDodgeTime": "500", "SrcDodgeDist": "1.47", "TargetDodgeDist": "0" } } }, { "name": "Tru tâm tà nghiệp", "id": "CS_jh_mhz05.json", "Photo": "icon/skill/cs_jh_mhz05.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Oán sát đoạn hồn", "id": "CS_jh_mhz06.json", "Photo": "icon/skill/cs_jh_mhz06.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "giá chiêu", "lock": 0 } }, { "name": "Thôi nhạc băng thiên", "id": "CS_jh_mhz07.json", "Photo": "icon/skill/cs_jh_mhz07.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Mãng loạn vân phù", "id": "CS_jh_mhz08.json", "Photo": "icon/skill/cs_jh_mhz08.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "4233", "LockTargetTime": "4233", "LockSrcDist": "-1.71", "LockTargetDist": "-2.01", "SrcDodgeTime": "500", "TargetDodgeTime": "500", "SrcDodgeDist": "-0.24", "TargetDodgeDist": "0" }, "isSP": true } }];
+const CS_jh_mhz = {
+  skilllist
+};
+export {
+  CS_jh_mhz as default,
+  skilllist
+};

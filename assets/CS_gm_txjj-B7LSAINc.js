@@ -1,0 +1,8 @@
+const skilllist = [{ "name": "Trách tụ khinh la", "id": "CS_gm_txjj01.json", "Photo": "icon/skill/cs_gm_txjj01.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Đỗ vũ thanh bi", "id": "CS_gm_txjj02.json", "Photo": "icon/skill/cs_gm_txjj02.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "3266", "LockTargetTime": "3266", "LockSrcDist": "0.16", "LockTargetDist": "4.8", "SrcDodgeTime": "1266", "TargetDodgeTime": "1266", "SrcDodgeDist": "-1.86", "TargetDodgeDist": "0" } } }, { "name": "Vạn nhụy tham soa", "id": "CS_gm_txjj03.json", "Photo": "icon/skill/cs_gm_txjj03.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Thiên sơn mộ tuyết", "id": "CS_gm_txjj04.json", "Photo": "icon/skill/cs_gm_txjj04.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Khoan hề xước hề", "id": "CS_gm_txjj05.json", "Photo": "icon/skill/cs_gm_txjj05.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Ngọc sấu đàn khinh", "id": "CS_gm_txjj06.json", "Photo": "icon/skill/cs_gm_txjj06.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "hư chiêu", "lock": 0 } }, { "name": "Thủ thứ hoa tùng", "id": "CS_gm_txjj07.json", "Photo": "icon/skill/cs_gm_txjj07.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "giá chiêu", "lock": 0 } }, { "name": "Tại thủy nhất phương", "id": "CS_gm_txjj08.json", "Photo": "icon/skill/cs_gm_txjj08.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0, "isSP": true } }];
+const CS_gm_txjj = {
+  skilllist
+};
+export {
+  CS_gm_txjj as default,
+  skilllist
+};

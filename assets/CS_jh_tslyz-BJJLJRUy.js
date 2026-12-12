@@ -1,0 +1,8 @@
+const skilllist = [{ "name": "Tịch dương tiêu cổ", "id": "CS_jh_tslyz01.json", "Photo": "icon/skill/wx_em0205.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Dương xuân bạch tuyết", "id": "CS_jh_tslyz02.json", "Photo": "icon/skill/wx_jy_dsq05.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0 } }, { "name": "Dương quan tam điệp", "id": "CS_jh_tslyz03.json", "Photo": "icon/skill/wx_jh_jlsz06.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "1400", "LockTargetTime": "1400", "LockSrcDist": "2.58", "LockTargetDist": "3.2", "SrcDodgeTime": "1400", "TargetDodgeTime": "1400", "SrcDodgeDist": "2.58", "TargetDodgeDist": "3" } } }, { "name": "Lịch dương vũ hâm", "id": "CS_jh_tslyz04.json", "Photo": "icon/skill/wx_jh_xl01.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": { "LockSrcTime": "633", "LockTargetTime": "633", "LockSrcDist": "1.02", "LockTargetDist": "1", "SrcDodgeTime": "633", "TargetDodgeTime": "633", "SrcDodgeDist": "1.02", "TargetDodgeDist": "0.6" } } }, { "name": "Dương húc sơn lập", "id": "CS_jh_tslyz05.json", "Photo": "icon/skill/wx_jh_arxh04.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "hư chiêu", "lock": 0 } }, { "name": "Dương ca thiên quân", "id": "CS_jh_tslyz06.json", "Photo": "icon/skill/wx_jh_arxh02.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "giá chiêu", "lock": 0 } }, { "name": "Lỗ dương huy qua", "id": "CS_jh_tslyz07.json", "Photo": "icon/skill/wx_jh_arxh03.png", "skill_var": { "wuxing": "Thái Cực", "skilltype": "thực chiêu", "lock": 0, "isSP": true } }];
+const CS_jh_tslyz = {
+  skilllist
+};
+export {
+  CS_jh_tslyz as default,
+  skilllist
+};
